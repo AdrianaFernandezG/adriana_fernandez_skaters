@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Grenze+Gotisch:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Oswald:wght@200..700&display=swap');
+
 *{
     margin:0;
     padding:0;
@@ -12,17 +13,21 @@
     /*========================================================
                     Variables de color
     ==========================================================*/
-    --bg_header: #535151;
-    --primary:  #757575;
+    --bg_header: #1A1C1B;
+    --navColor: #2D2E30;
+    --primary:  #FDFDFD;
     --stroke: #7BFF3E;
-    --accent:#FF9E42;
+    --accent:#AFFC88;
+    --background: #A1A1A1;
+    --mainBackground: #5E605F;
+    --white: #fff;
+
     /*========================================================
                     TyPOGRAPHI
     ==========================================================*/
     --font_principal: "Black Ops One", system-ui;
     /*los valores duplicados se pueden simplificar*/
-    --font_secundaria: "Montserrat", sans-serif;
-    --white: #fff;
+    --font_secundaria: "Oswald", system-ui;
     /*========================================================
                     Variables spacers
     ==========================================================*/
@@ -44,7 +49,7 @@
 
 }
 body{
-    background-color: var(--primary);
+    background-color: var(--background);
 
 }
 .site-header{
@@ -65,19 +70,18 @@ body{
 
 .site-header section{
     display: flex;
-    padding: var(--8, 8px) var(--16, 16px);
     justify-content: center;
     align-items: center;
-    gap: auto;
+    width: 100%;
     align-self: stretch;
 }
 
 .site-header .main-navegation{
-    background-color: var(--stroke);
+    background-color: var(--navColor);
     display: flex;
-    padding: var(--s8) var(--s16);
     justify-content: center;
     align-items: center;
+    padding: var(--s8) 0;
     gap: auto;
     align-self: stretch;
 }
@@ -86,8 +90,7 @@ ul{
     
     display: flex;
     justify-content: space-between; 
-    width: 100%;
-    padding: var(--btn-padding-x) var(--btn-padding-y);    
+    gap: 80px;    
     
 }
 
@@ -96,8 +99,8 @@ ul{
     display: inline-flex;   
     align-items:center;     
     justify-content: center; 
-    background-color: var(--stroke);
-    color: var(--bg_header);
+    background-color: transparent;
+    color: var(--accent);
     border: none;
     font-family: var(--font_secundaria);
 }
@@ -106,6 +109,15 @@ img{
     width: 30%;
     height: 20%;
 }
+
+main{
+    padding: 0 var(--s64);
+}
+
+.inicio{
+    background-color: var(--mainBackground);
+}
+
 
 .description{
     display: flex;
@@ -124,14 +136,15 @@ img{
 }
 
 .description h2{
-    color: var(--accent);
+    color: var(--stroke);
+    font-family: var(--font_secundaria);
     font-size: 58px;
-    font-style: normal;
-    font-weight: 700;
-    line-height: normal;
+    font-weight: bolder;
 }
 
 .content-section .list-of-img{
+    font-family: var(--font_secundaria);
+    font-weight: bolder;
     display: flex;
     justify-content: space-between;
     align-items: center;
