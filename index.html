@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SoulSkate</title>
     <link rel="stylesheet" href="./assets/css/styles.css">
+    <script src="assets/js/app.js" defer></script> 
 </head>
 <body>
     <div class="container">
@@ -45,16 +46,16 @@
             </nav>
         </header>
         <main>
-            <div class="inicio">
-                <section class="description">
+            <section class="description">
                 <header> 
-                    <h2> La experiencia del skate en un solo lugar</h2>
+                    <h2> Las Experiencias del Skate En un solo lugar</h2>
                 </header>
                 <p>
-                    Aquí encontrarás todas las experiencias 
-                    que skaters vivieron en la subcultura del skate, 
-                    encontrarás playlists de música y anuncios de tocadas musicales 
-                    de integrantes de la subcultura.
+                    La escena contada por quienes la patinan. 
+                    Sumérgete en las experiencias de la banda, 
+                    descubre qué suena en nuestros audífonos 
+                    y no te pierdas los próximos toquines 
+                    y eventos de la crew.
                 </p>
             </section>
             <section class="content-section">
@@ -62,24 +63,66 @@
                     <h3>Lo más destacado:</h3>
                 </header>
                 <div class="list-of-img">
-                    <div class="img+p">
-                        <img src="./assets/images/mikolaj-felinski-1Wj3SLoQGcU-unsplash.jpg" alt="Un skater subido haciendo un truco">
-                        <p>La vez que me rompí el brazo por un truco de skate</p>
-                    </div>
+                    <article class="skate-card">
+                        <header class="card-category">
+                        <h3>Fails</h3>
+                        </header>
+                        <div class="card-image">
+                            <img src="./assets/images/nick-mollenbeck-GXSia9SAGTI-unsplash.jpg" alt="Truco de skate">
+                        </div>
+                        <div class="card-author">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <path d="M6.5 19a6.5 6.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <span>Peter Beherens</span>
+                        </div>
+                        <p class="card-title">
+                        La vez que me rompí el brazo por un truco de skate
+                        </p>
+                    </article>
 
-                    <div class="img+p">
-                        <img src="./assets/images/tom-morbey-Ke_bXG4dc2w-unsplash.jpg" alt="Un skater subido haciendo un truco">
-                        <p>Drop-Ins</p>
-                    </div>
+                    <!-- Card 2 -->
+                    <article class="skate-card">
+                        <header class="card-category">
+                        <h3>Glosario</h3>
+                        </header>
+                        <div class="card-image">
+                            <img src="./assets/images/nick-mollenbeck-GXSia9SAGTI-unsplash.jpg" alt="Drops-In">
+                        </div>
+                        <div class="card-author">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <path d="M6.5 19a6.5 6.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        <span>SoulSkate</span>
+                        </div>
+                        <p class="card-title">Drops-In</p>
+                    </article>
 
-                    <div class="img+p">
-                        <img src="./assets/images/nick-mollenbeck-GXSia9SAGTI-unsplash.jpg" alt="Un skater subido haciendo un truco">
-                        <p>Nuestra Noche de Spots</p>
-                    </div>
+                    <!-- Card 3 -->
+                    <article class="skate-card">
+                        <header class="card-category">
+                        <h3>Anécdotas</h3>
+                        </header>
+                        <div class="card-image">
+                            <img src="./assets/images/nick-mollenbeck-GXSia9SAGTI-unsplash.jpg" alt="Noche de Spots">
+                        </div>
+                        <div class="card-author">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <path d="M6.5 19a6.5 6.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <span>Pablo Ramirez</span>
+                        </div>
+                        <p class="card-title">Noche de Spots</p>
+                    </article>
 
                 </div>
             </section>
-            </div>
         </main>
     </div>
     <footer class="site-footer">
