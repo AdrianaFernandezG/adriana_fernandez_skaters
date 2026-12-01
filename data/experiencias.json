@@ -1,8 +1,657 @@
 {
-  "experiencia": [
+  "experiencias": [
     {
-        "img": "",
-      "nombre": ""
+      "nombre": "Fails",
+      "subcategorias": [
+        {
+          "nombre": "Accidentes",
+          "eventos": [
+            {
+              "id": "La-vez-que-me-rompí-el-brazo-por-un-truco-de-skate",
+              "autor": "Peter Beherens",
+              "titulo": "La vez que me rompí el brazo por un truco de skate",
+              "imagen1": "./assets/images/nick-mollenbeck-GXSia9SAGTI-unsplash.jpg",
+              "parrafo1": "El sol caía sobre el parque de skate y mis amigos ya juntaban sus cosas. Todo indicaba que la sesión del día había terminado, pero frente a mí se erigía una barandilla metálica de cuatro escalones. Llevaba semanas obsesionado con lograr un boardslide perfecto. Dije la frase que todo skater conoce y teme: “Una más y nos vamos”.",
+              "imagen2": "./assets/images/imagenSkate1.jpg",
+              "imagen3": "./assets/images/escena accidente 1.jpg",
+              "parrafo2": "Me impulsé con fuerza, escuché el pop seco de la tabla contra el piso y logré encajar sobre el tubo metalizado. Por un microsegundo sentí la gloria del deslizamiento. Pero el exceso de confianza me traicionó: incliné el cuerpo de más, la tabla salió disparada y quedé flotando en el aire sin nada bajo los pies.",
+              "imagen4": "./assets/images/skate2.jpg"
+            },
+            {
+              "id": "una-piedrita-en-bajada-me-mando-al-hospital",
+              "autor": "Mateo Quispe",
+              "titulo": "Una piedrita en bajada me mandó directo a urgencias",
+              "imagen1": "./assets/images/skate2.jpg",
+              "parrafo1": "Bajábamos a toda velocidad por una avenida empinada de Sopocachi un domingo por la mañana cuando el tráfico era casi nulo. La adrenalina del downhill con ruedas duras de street te hace sentir invencible, hasta que escuchas ese sonido metálico y seco de una rueda bloqueándose en seco contra el asfalto.",
+              "imagen2": "./assets/images/accidentes2.jpg",
+              "imagen3": "./assets/images/accidentes3.jpg",
+              "parrafo2": "Una diminuta piedra de grava frenó la rueda delantera en seco. Salí catapultado como un proyectil unos cuatro metros hacia adelante, aterrizando con las palmas y el hombro izquierdo sobre el pavimento rugoso. La tabla siguió rodando sola dos cuadras más mientras yo intentaba recuperar el aire.",
+              "imagen4": "./assets/images/imagenSkate1.jpg"
+            },
+            {
+              "id": "el-drop-in-mas-alto-de-mi-vida-termino-en-yeso",
+              "autor": "Valeria Méndez",
+              "titulo": "El drop-in más alto de mi vida terminó en yeso",
+              "imagen1": "./assets/images/accidente-bowl-1.jpg",
+              "parrafo1": "Era mi primera vez visitando el bowl profundo de Pura Pura. Desde arriba el coping parecía un precipicio vertical, pero mis amigos me animaron diciendo que solo tenía que echar el peso hacia adelante y comprometerme sin dudar. Puse el tail en el borde y respiré hondo.",
+              "imagen2": "./assets/images/accidente-bowl-2.jpg",
+              "imagen3": "./assets/images/accidente-bowl-3.jpg",
+              "parrafo2": "En el último segundo el miedo me hizo echar los hombros hacia atrás. Las ruedas traseras tocaron la transición, la tabla salió disparada hacia el centro del bowl y caí de espaldas desde casi tres metros de altura. Al apoyar la muñeca derecha para frenar el golpe, sentí un chasquido inmediato.",
+              "imagen4": "./assets/images/skate2.jpg"
+            },
+            {
+              "id": "fisura-de-tobillo-en-las-gradas-de-la-plaza",
+              "autor": "Diego Arancibia",
+              "titulo": "Fisura de tobillo intentando un kickflip en seis gradas",
+              "imagen1": "./assets/images/accidente-gradas-1.jpg",
+              "parrafo1": "Llevábamos toda la tarde grabando clips en un spot callejero con seis escalones anchos y un piso bastante gastado. Ya había caído dos veces cerca de planchar el kickflip, así que ajusté los cordones, limpié la lija y tomé carrera desde la esquina para tener suficiente velocidad.",
+              "imagen2": "./assets/images/accidente-gradas-2.jpg",
+              "imagen3": "./assets/images/accidente-gradas-3.jpg",
+              "parrafo2": "El giro de la tabla salió limpio en el aire, pero al bajar no vi que estaba cayendo justo sobre el canto de la madera. Mi pie derecho aterrizó en el filo de la tabla, el tobillo se dobló por completo hacia afuera y caí rodando al suelo mientras el camarógrafo corría a cortar la grabación.",
+              "imagen4": "./assets/images/imagenSkate1.jpg"
+            }
+          ]
+        },
+        {
+          "nombre": "Trucos Arriesgados",
+          "eventos": [
+            {
+              "id": "hardflip-sobre-nueve-gradas-en-el-centro",
+              "autor": "Carlos Torrez",
+              "titulo": "Clavar un hardflip limpio sobre nueve gradas con caída inclinada",
+              "imagen1": "./assets/images/arriesgado-gradas-1.jpg",
+              "parrafo1": "Ese set de nueve escalones tenía una recepción estrecha y con pendiente hacia una avenida transitada. Llevaba meses visualizando el hardflip ahí porque la rotación vertical de la tabla exige abrir las piernas al máximo y no deja margen para corregir en el aire. Pedí a un amigo que vigilara el tráfico en la esquina mientras tomaba carrera.",
+              "imagen2": "./assets/images/arriesgado-gradas-2.jpg",
+              "imagen3": "./assets/images/arriesgado-gradas-3.jpg",
+              "parrafo2": "Pateé el tail con toda la fuerza posible y sentí cómo la tabla giraba justo debajo de mí sin rozar los escalones. Aterricé con ambos pies sobre los tornillos, flexioné las rodillas para absorber el impacto brutal de la altura y salí rodando directo hacia la calle con los brazos en alto.",
+              "imagen4": "./assets/images/skate2.jpg"
+            },
+            {
+              "id": "feeble-grind-en-baranda-alta-sin-protecciones",
+              "autor": "Renata Chávez",
+              "titulo": "Bajar una baranda redonda de doce escalones en feeble grind",
+              "imagen1": "./assets/images/arriesgado-rail-1.jpg",
+              "parrafo1": "Las barandas redondas largas son intimidantes porque cualquier desequilibrio lateral te lanza directo contra el metal o los escalones de cemento. Limpié el tubo con un trapo seco, revisé que los trucks estuvieran bien ajustados y me lancé con velocidad constante para no quedarme frenada a mitad del recorrido.",
+              "imagen2": "./assets/images/arriesgado-rail-2.jpg",
+              "imagen3": "./assets/images/arriesgado-rail-3.jpg",
+              "parrafo2": "Encajé el truck trasero en el tubo mientras el delantero colgaba por fuera del riel. El deslizamiento fue rápido y silencioso hasta el final; al llegar al último escalón di un pequeño toque hacia afuera para despegar y caí firme sobre el concreto plano.",
+              "imagen4": "./assets/images/imagenSkate1.jpg"
+            },
+            {
+              "id": "transfer-de-bowl-a-bowl-a-toda-velocidad",
+              "autor": "Santiago Loayza",
+              "titulo": "Volar un transfer entre dos bowls profundos sin perder línea",
+              "imagen1": "./assets/images/arriesgado-bowl-1.jpg",
+              "parrafo1": "En el parque había una pared divisoria de casi dos metros de ancho entre el bowl mediano y el profundo. Para cruzarla sin tocar el coping intermedio necesitabas bombear cada curva con precisión milimétrica y salir disparado completamente vertical en la rampa de despegue.",
+              "imagen2": "./assets/images/arriesgado-bowl-2.jpg",
+              "imagen3": "./assets/images/arriesgado-bowl-3.jpg",
+              "parrafo2": "Tomé impulso desde la esquina opuesta, subí la pared a máxima velocidad y sentí la ingravidez en el punto más alto del vuelo. Al mirar hacia abajo vi la transición del segundo bowl justo debajo de mis ruedas, ajusté los hombros y entré suave en la bajada.",
+              "imagen4": "./assets/images/skate2.jpg"
+            },
+            {
+              "id": "kickflip-crooked-en-borde-sobre-un-vacio",
+              "autor": "Martín Zeballos",
+              "titulo": "Entrar de kickflip a crooked grind en un cajón elevado sobre desnivel",
+              "imagen1": "./assets/images/arriesgado-ledge-1.jpg",
+              "parrafo1": "No era un cajón común: al costado tenía una caída de más de un metro hacia unas jardineras de piedra, así que pasarse de largo significaba una caída muy fea. Pasé un poco de cera en la esquina metálica y me concentré en clavar la nariz de la tabla con total control.",
+              "imagen2": "./assets/images/arriesgado-ledge-2.jpg",
+              "imagen3": "./assets/images/arriesgado-ledge-3.jpg",
+              "parrafo2": "El flip giró rápido y atrapé la tabla en el aire justo antes de bloquear el truck delantero en crooked. Deslicé los tres metros del borde manteniendo el peso sobre el pie de adelante y salí con un nollie suave hacia la acera.",
+              "imagen4": "./assets/images/imagenSkate1.jpg"
+            }
+          ]
+        },
+        {
+          "nombre": "Errores de Inicio",
+          "eventos": [
+            {
+              "id": "poner-el-pie-de-apoyo-muy-atras-al-impulsarse",
+              "autor": "Adriana Flores",
+              "titulo": "Impulsarme como si estuviera en un monopatín y salir volando hacia atrás",
+              "imagen1": "./assets/images/error-impulso-1.jpg",
+              "parrafo1": "El primer día que me subí a una tabla cometí el error clásico de todo principiante: puse el pie delantero casi en la mitad de la tabla mirando hacia el frente en lugar de alinearlo sobre los tornillos delanteros. Pensé que así tendría más control al empujar con el otro pie.",
+              "imagen2": "./assets/images/error-impulso-2.jpg",
+              "imagen3": "./assets/images/error-impulso-3.jpg",
+              "parrafo2": "Al apoyar el segundo pie sobre el tail, la tabla hizo palanca inmediatamente, se levantó de punta y salí deslizando hacia atrás directo al cemento. Ese día aprendí que el peso siempre va repartido entre ambos ejes y nunca detrás de los tornillos traseros.",
+              "imagen4": "./assets/images/skate2.jpg"
+            },
+            {
+              "id": "patinar-en-mongo-durante-meses-sin-darme-cuenta",
+              "autor": "Kevin Huanca",
+              "titulo": "Aprender a empujarme en 'mongo' y tardar un año en quitarme la mala costumbre",
+              "imagen1": "./assets/images/error-mongo-1.jpg",
+              "parrafo1": "Nadie me explicó con qué pie debía impulsarme, así que me sentí más cómodo dejando el pie trasero sobre la tabla y empujando con el delantero. Al principio parecía funcionar bien para pasear por el parque, pero en cuanto intenté hacer trucos en movimiento todo se volvió un caos.",
+              "imagen2": "./assets/images/error-mongo-2.jpg",
+              "imagen3": "./assets/images/error-mongo-3.jpg",
+              "parrafo2": "Perdía muchísimo tiempo acomodando ambos pies después de cada impulso antes de poder preparar un ollie, además de perder estabilidad en velocidad. Tuve que volver a empezar desde cero practicando el impulso normal hasta que mi cuerpo lo automatizó.",
+              "imagen4": "./assets/images/imagenSkate1.jpg"
+            },
+            {
+              "id": "comprar-una-tabla-de-supermercado-creyendo-que-era-igual",
+              "autor": "Paola Gutierrez",
+              "titulo": "Comprar una tabla barata de juguetería y creer que yo no servía para el skate",
+              "imagen1": "./assets/images/error-tabla-1.jpg",
+              "parrafo1": "Para ahorrar dinero compré una tabla armada en una tienda departamental con ruedas de plástico duro y trucks metálicos que parecían soldados. Estuve dos semanas frustrada porque las ruedas apenas giraban dos metros y era imposible doblar inclinándose hacia los lados.",
+              "imagen2": "./assets/images/error-tabla-2.jpg",
+              "imagen3": "./assets/images/error-tabla-3.jpg",
+              "parrafo2": "Cuando un amigo del parque me prestó su tabla profesional con rodamientos ABEC y goma uretano de verdad, sentí que flotaba sobre el suelo. Ahí entendí que una mala tabla te frena el progreso desde el primer minuto.",
+              "imagen4": "./assets/images/skate2.jpg"
+            },
+            {
+              "id": "apretar-los-trucks-al-maximo-por-miedo-a-perder-equilibrio",
+              "autor": "Luis Fernando Cruz",
+              "titulo": "Apretar tanto las tuercas de los ejes que reventé las gomas internas",
+              "imagen1": "./assets/images/error-trucks-1.jpg",
+              "parrafo1": "Al sentir que la tabla se movía hacia los lados cuando me subía, pensé que estaba defectuosa o floja. Agarré una llave inglesa y apreté el kingpin hasta que la rosca no dio más, dejando los ejes completamente rígidos como un bloque de piedra.",
+              "imagen2": "./assets/images/error-trucks-2.jpg",
+              "imagen3": "./assets/images/error-trucks-3.jpg",
+              "parrafo2": "Al no poder girar suavemente con el peso del cuerpo, tenía que bajarme cada dos metros para levantar la nariz y acomodar la dirección, hasta que los bushings se partieron por la presión. Aprender a soltar un poco los trucks cambió mi equilibrio por completo.",
+              "imagen4": "./assets/images/imagenSkate1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Movidas",
+      "subcategorias": [
+        {
+          "nombre": "Reuniones Pasadas",
+          "eventos": [
+            {
+              "id": "go-skateboarding-day-en-el-prado-de-la-paz",
+              "autor": "Ricardo Mendoza",
+              "titulo": "Más de trescientos skaters tomando El Prado en el Go Skateboarding Day",
+              "imagen1": "./assets/images/reunion-gsd-1.jpg",
+              "parrafo1": "El 21 de junio pasado nos reunimos desde temprano en la plaza del Estudiante para celebrar el día mundial del skate con una caravana masiva por todo el centro. Vinieron crews de El Alto, Zona Sur y el centro cargando parlantes portátiles, cajones de madera hechos a mano y rampas transportables.",
+              "imagen2": "./assets/images/reunion-gsd-2.jpg",
+              "imagen3": "./assets/images/reunion-gsd-3.jpg",
+              "parrafo2": "Durante casi cuatro horas convertimos la avenida en un circuito callejero improvisado con best tricks en cada esquina, intercambio de piezas usadas para quienes tenían tablas rotas y música punk en vivo hasta que cayó la tarde.",
+              "imagen4": "./assets/images/skate2.jpg"
+            },
+            {
+              "id": "campeonato-nocturno-de-best-trick-en-pura-pura",
+              "autor": "Daniela Quisbert",
+              "titulo": "Torneo nocturno bajo reflectores en el skatepark de Pura Pura",
+              "imagen1": "./assets/images/reunion-nocturna-1.jpg",
+              "parrafo1": "Conseguimos alquilar dos generadores eléctricos y cuatro reflectores industriales para iluminar el bowl y la pirámide central durante toda la noche del sábado. La convocatoria se compartió solo por grupos locales, pero para las ocho de la noche las gradas estaban completamente llenas.",
+              "imagen2": "./assets/images/reunion-nocturna-2.jpg",
+              "imagen3": "./assets/images/reunion-nocturna-3.jpg",
+              "parrafo2": "El formato fue de jam libre por rondas de veinte minutos donde cada truco planchado sumaba puntos directos frente al público. La energía fue increíble y cerramos la jornada con una ronda final de muerte súbita en el riel largo.",
+              "imagen4": "./assets/images/imagenSkate1.jpg"
+            },
+            {
+              "id": "sesion-de-reconstruccion-y-bacheo-del-spot-local",
+              "autor": "Marco Antonio Siles",
+              "titulo": "Jornada comunitaria mezclando cemento para reparar nuestro spot favorito",
+              "imagen1": "./assets/images/reunion-diy-1.jpg",
+              "parrafo1": "Después de meses viendo cómo las grietas del suelo y los bordes destruidos hacían imposible patinar nuestra plaza habitual, organizamos una vaquita entre veinte skaters para comprar bolsas de cemento, arena fina, fierro angular y cera.",
+              "imagen2": "./assets/images/reunion-diy-2.jpg",
+              "imagen3": "./assets/images/reunion-diy-3.jpg",
+              "parrafo2": "Pasamos todo el domingo mezclando concreto en baldes, alisando transiciones con llanas metálicas y colocando ángulos nuevos en los cajones. A la semana siguiente volvimos para estrenar el concreto curado con una sesión inaugural entre todos los que pusieron mano de obra.",
+              "imagen4": "./assets/images/skate2.jpg"
+            },
+            {
+              "id": "encuentro-interdepartamental-de-skate-en-el-alto",
+              "autor": "Bryan Choque",
+              "titulo": "Encuentro interdepartamental con crews invitados de Cochabamba y Santa Cruz",
+              "imagen1": "./assets/images/reunion-inter-1.jpg",
+              "parrafo1": "El mes pasado recibimos a delegaciones de skaters que viajaron toda la noche en flota para compartir tres días de sesiones callejeras por distintos spots de la ciudad. Empezamos calentando en rieles planos y terminamos recorriendo las bajadas más técnicas de la zona.",
+              "imagen2": "./assets/images/reunion-inter-2.jpg",
+              "imagen3": "./assets/images/reunion-inter-3.jpg",
+              "parrafo2": "Más allá de los trucos pesados que se grabaron para el video resumen, lo mejor fue el intercambio de estilos y la hospitalidad de hospedar en nuestras casas a quienes llegaron de otros departamentos.",
+              "imagen4": "./assets/images/imagenSkate1.jpg"
+            }
+          ]
+        },
+        {
+          "nombre": "SkateParks",
+          "subcategoría":[
+            {
+              "nombre": "Pura Pura",
+              "eventos": [
+                {
+                  "id": "inauguracion-caotica-del-skatepark-de-pura-pura",
+                  "autor": "Mateo Quispe",
+                  "titulo": "El día que estrenamos Pura Pura con más de doscientos skaters en el mismo bowl",
+                  "imagen1": "./assets/images/purapura-estreno-1.jpg",
+                  "parrafo1": "Cuando finalmente abrieron las puertas del skatepark de Pura Pura, el concreto todavía olía a obra nueva y la emoción era total. Nadie quería quedarse fuera: había filas en cada quarter pipe, gente probando líneas cruzadas y cámaras filmando desde el borde de la piscina grande.",
+                  "imagen2": "./assets/images/purapura-estreno-2.jpg",
+                  "imagen3": "./assets/images/purapura-estreno-3.jpg",
+                  "parrafo2": "Era casi imposible hacer una ronda completa sin esquivar al menos tres tablas sueltas rodando por el fondo del bowl, pero nadie se enojaba. Terminamos la tarde sentados en el pasto alrededor del parque compartiendo refrescos y celebrando que por fin teníamos un spot de ese nivel en La Paz.",
+                  "imagen4": "./assets/images/skate2.jpg"
+                },
+                {
+                  "id": "quedarnos-sin-aire-en-la-primera-sesion-en-altura",
+                  "autor": "Camila Rojas",
+                  "titulo": "Recibir a skaters visitantes en Pura Pura y verlos quedarse sin aire en tres rondas",
+                  "imagen1": "./assets/images/purapura-altura-1.jpg",
+                  "parrafo1": "Un grupo de amigos que llegó de Santa Cruz pensó que iba a patinar cuatro horas seguidas en Pura Pura como hacían en su ciudad. Apenas empezaron a bombear las transiciones del bowl profundo y a subir por la zona de street, el frío seco y la altura de La Paz les pasaron factura.",
+                  "imagen2": "./assets/images/purapura-altura-2.jpg",
+                  "imagen3": "./assets/images/purapura-altura-3.jpg",
+                  "parrafo2": "A los quince minutos estaban apoyados sobre las barandas tomando agua y pidiendo descanso entre intento e intento. Entre risas les tuvimos que enseñar a dosificar las rondas, abrigarse apenas dejaban de moverse y acostumbrarse al ritmo del parque.",
+                  "imagen4": "./assets/images/imagenSkate1.jpg"
+                },
+                {
+                  "id": "patinar-con-neblina-espesa-y-granizo-sorpresa-en-el-parque",
+                  "autor": "Sebastián Paredes",
+                  "titulo": "Cuando una granizada repentina nos obligó a refugiarnos bajo los árboles de Pura Pura",
+                  "imagen1": "./assets/images/purapura-clima-1.jpg",
+                  "parrafo1": "Habíamos subido hasta Pura Pura con un sol radiante, pero como siempre pasa en la ciudad, en cuestión de diez minutos unas nubes negras cubrieron el cerro y empezó a caer granizo fino sobre el concreto. Todos corrimos con las tablas bajo el brazo hacia las zonas techadas y los eucaliptos del parque.",
+                  "imagen2": "./assets/images/purapura-clima-2.jpg",
+                  "imagen3": "./assets/images/purapura-clima-3.jpg",
+                  "parrafo2": "En cuanto paró de caer hielo, sacamos poleras viejas y trapos para secar el fondo del bowl y las rampas de street entre todos. Al cabo de media hora el concreto volvió a secarse y seguimos patinando con un atardecer increíble iluminando todo el valle.",
+                  "imagen4": "./assets/images/skate2.jpg"
+                },
+                {
+                  "id": "sesion-de-domingo-eterna-con-parlante-y-perros-del-parque",
+                  "autor": "Valeria Méndez",
+                  "titulo": "Las clásicas tardes de domingo en Pura Pura entre música, risas y perros persiguiendo tablas",
+                  "imagen1": "./assets/images/purapura-domingo-1.jpg",
+                  "parrafo1": "Los domingos por la tarde Pura Pura se convierte en el punto de encuentro obligatorio donde se mezclan principiantes dando sus primeros empujes con los veteranos tirando trucos pesados en la pirámide. Alguien siempre lleva un parlante portátil con punk y hip hop que retumba en todo el parque.",
+                  "imagen2": "./assets/images/purapura-domingo-2.jpg",
+                  "imagen3": "./assets/images/purapura-domingo-3.jpg",
+                  "parrafo2": "Lo más gracioso de cada domingo es cuando los perros del parque deciden perseguir las ruedas de quienes bajan rápido por las rampas, obligándonos a frenar de golpe entre carcajadas antes de volver a subir para la última ronda antes de que anochezca.",
+                  "imagen4": "./assets/images/imagenSkate1.jpg"
+                }
+              ]
+            },
+            {
+              "nombre": "6 de agosto",
+              "eventos": [
+                {
+                  "id": "sesiones-en-el-espacio-compacto-de-la-6-de-agosto",
+                  "autor": "Diego Arancibia",
+                  "titulo": "Aprender a medir cada línea en el skatepark de la 6 de Agosto cuando está lleno",
+                  "imagen1": "./assets/images/6agosto-lleno-1.jpg",
+                  "parrafo1": "El skatepark de la 6 de Agosto tiene una ubicación céntrica envidiable, pero su tamaño compacto obliga a tener reflejos de gato cuando se juntan más de veinte skaters a la vez. Cada quien espera su turno en los bordes mientras se cruzan líneas entre los cajones, las rampas y el riel central.",
+                  "imagen2": "./assets/images/6agosto-lleno-2.jpg",
+                  "imagen3": "./assets/images/6agosto-lleno-3.jpg",
+                  "parrafo2": "Pese a lo apretado del espacio, esa misma cercanía hace que todos celebren cada truco que sale limpio. Más de una vez terminamos inventando juegos de S.K.A.T.E. improvisados en la esquina más tranquila mientras esperábamos que se despejara la rampa principal.",
+                  "imagen4": "./assets/images/skate2.jpg"
+                },
+                {
+                  "id": "escaparse-despues-de-clases-a-patinar-en-la-6-de-agosto",
+                  "autor": "Sofía Gutiérrez",
+                  "titulo": "Salir directo de la universidad con la mochila al hombro para sesionar en la 6 de Agosto",
+                  "imagen1": "./assets/images/6agosto-tarde-1.jpg",
+                  "parrafo1": "Al estar en plena avenida 6 de Agosto, el parque siempre fue la parada obligatoria después de clases o del trabajo. Llegábamos con las mochilas pesadas llenas de cuadernos, las dejábamos apiladas junto al muro y nos poníamos a calentar antes de que bajara el sol detrás de los edificios.",
+                  "imagen2": "./assets/images/6agosto-tarde-2.jpg",
+                  "imagen3": "./assets/images/6agosto-tarde-3.jpg",
+                  "parrafo2": "Con el ruido del tráfico de la avenida de fondo y las luces de los edificios encendiéndose poco a poco, esas sesiones cortas de una hora entre semana terminaban siendo el mejor desestrés después de un día largo.",
+                  "imagen4": "./assets/images/imagenSkate1.jpg"
+                },
+                {
+                  "id": "rescatar-la-tabla-antes-de-que-salga-a-la-avenida-6-de-agosto",
+                  "autor": "Lucas Fernández",
+                  "titulo": "La clásica carrera de velocidad para frenar una tabla suelta rumbo a la avenida",
+                  "imagen1": "./assets/images/6agosto-avenida-1.jpg",
+                  "parrafo1": "Todo skater que haya patinado en la 6 de Agosto conoce ese microinfarto cuando fallas un truco cerca de la salida y ves tu tabla rodando directo hacia el tráfico de la avenida. El reflejo automático es salir corriendo como velocista olímpico gritando para que alguien la pise antes de que cruce el bordillo.",
+                  "imagen2": "./assets/images/6agosto-avenida-2.jpg",
+                  "imagen3": "./assets/images/6agosto-avenida-3.jpg",
+                  "parrafo2": "Entre risas y sustos, siempre hay algún compañero atento cerca de la reja que mete el pie justo a tiempo para salvar el deck de los minibuses, convirtiendo cada rescate en una anécdota más de la tarde.",
+                  "imagen4": "./assets/images/skate2.jpg"
+                },
+                {
+                  "id": "encuentros-casuales-y-trueque-de-piezas-en-la-6-de-agosto",
+                  "autor": "Andrés Villarroel",
+                  "titulo": "Ir a patinar solo a la 6 de Agosto y terminar armando sesión con desconocidos",
+                  "imagen1": "./assets/images/6agosto-comunidad-1.jpg",
+                  "parrafo1": "Lo mejor de caer sin plan al parque de la 6 de Agosto es que nunca patinas solo por mucho tiempo. Basta con empezar a tirar unos ollies o grinds en el cajón para que alguien te preste una llave T, te regale un poco de cera o te rete a intentar un truco nuevo.",
+                  "imagen2": "./assets/images/6agosto-comunidad-2.jpg",
+                  "imagen3": "./assets/images/6agosto-comunidad-3.jpg",
+                  "parrafo2": "Muchas de las amistades con las que hoy salimos a grabar por toda La Paz nacieron ahí mismo, sentados en el borde del parque compartiendo refrescos y analizando qué pieza tocaba cambiar en la siguiente quincena.",
+                  "imagen4": "./assets/images/imagenSkate1.jpg"
+                }
+              ]
+            },
+            {
+              "nombre": "Avenida del Poeta",
+              "eventos": [
+                {
+                  "id": "patinar-con-vista-al-illimani-en-la-avenida-del-poeta",
+                  "autor": "Carlos Torrez",
+                  "titulo": "Sesiones al atardecer en el skatepark de la Avenida del Poeta con el Illimani de fondo",
+                  "imagen1": "./assets/images/poeta-atardecer-1.jpg",
+                  "parrafo1": "Pocas pistas tienen una vista tan brutal como el skatepark de la Avenida del Poeta. Bajar por las rampas con toda la ciudad abriéndose hacia abajo y el Illimani tiñéndose de naranja al final de la tarde convierte cualquier sesión común en una postal inolvidable para grabar clips.",
+                  "imagen2": "./assets/images/poeta-atardecer-2.jpg",
+                  "imagen3": "./assets/images/poeta-atardecer-3.jpg",
+                  "parrafo2": "Cuando empieza a bajar el sol y sube el viento frío desde la quebrada, nos abrigamos con doble polera y aprovechamos la última luz dorada para intentar los trucos más fotogénicos en la pirámide y los bordes.",
+                  "imagen4": "./assets/images/skate2.jpg"
+                },
+                {
+                  "id": "viento-cruzado-en-pleno-vuelo-en-la-avenida-del-poeta",
+                  "autor": "Renata Chávez",
+                  "titulo": "Cuando las ráfagas de viento de la Avenida del Poeta te desvían la tabla en el aire",
+                  "imagen1": "./assets/images/poeta-viento-1.jpg",
+                  "parrafo1": "Al estar ubicado en un sector abierto junto al barranco de la avenida, el viento cruzado en la Avenida del Poeta juega un papel clave en cada salto. Más de una vez pateas un kickflip perfecto y una ráfaga lateral te mueve la tabla unos centímetros justo antes de caer.",
+                  "imagen2": "./assets/images/poeta-viento-2.jpg",
+                  "imagen3": "./assets/images/poeta-viento-3.jpg",
+                  "parrafo2": "Aprendimos a calcular la dirección del aire antes de tomar impulso y a mantener los pies más cerca de la lija, logrando dominar las líneas incluso en las tardes más ventosas de agosto.",
+                  "imagen4": "./assets/images/imagenSkate1.jpg"
+                },
+                {
+                  "id": "bajar-desde-miraflores-rodando-hasta-la-avenida-del-poeta",
+                  "autor": "Santiago Loayza",
+                  "titulo": "Llegar al skatepark de la Avenida del Poeta tras un descenso rápido desde Miraflores",
+                  "imagen1": "./assets/images/poeta-bajada-1.jpg",
+                  "parrafo1": "Parte del ritual de ir a patinar a la Avenida del Poeta empieza mucho antes de entrar al parque: bajar rodando desde las calles de Miraflores o Sopocachi aprovechando la pendiente hasta llegar ya calientes y con las piernas listas para darle duro al concreto.",
+                  "imagen2": "./assets/images/poeta-bajada-2.jpg",
+                  "imagen3": "./assets/images/poeta-bajada-3.jpg",
+                  "parrafo2": "Entre el rugido constante de los autos pasando por la avenida principal y el sonido de nuestras ruedas en la pista, se arma un ambiente urbano único donde el ritmo nunca baja.",
+                  "imagen4": "./assets/images/skate2.jpg"
+                },
+                {
+                  "id": "sesiones-de-sabado-y-fotografia-callejera-en-el-poeta",
+                  "autor": "Daniela Paz",
+                  "titulo": "Sábados de cámaras, lentes ojo de pez y líneas largas en la Avenida del Poeta",
+                  "imagen1": "./assets/images/poeta-fotos-1.jpg",
+                  "parrafo1": "Por la luz abierta y el horizonte despejado de la zona, el skatepark de la Avenida del Poeta se volvió uno de los spots favoritos de los fotógrafos y filmers locales para armar sesiones completas de fin de semana.",
+                  "imagen2": "./assets/images/poeta-fotos-2.jpg",
+                  "imagen3": "./assets/images/poeta-fotos-3.jpg",
+                  "parrafo2": "Pasábamos horas repitiendo la misma línea para encuadrar el truco justo con los puentes y edificios de fondo, celebrando cada toma lograda mientras compartíamos empanadas y refrescos en los descansos.",
+                  "imagen4": "./assets/images/imagenSkate1.jpg"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Música",
+      "subcategorias":[
+        {
+          "nombre": "Playlists de Spotify",
+          "eventos": [
+            {
+              "id": "skate-punk-noventero-para-sesiones-rapidas",
+              "autor": "Andrés Gómez",
+              "titulo": "Skate Punk Noventero: Energía pura para sesiones de alta velocidad",
+              "imagen1": "./assets/images/album1.jpg",
+              "descripcion": "Una selección cargada de baterías aceleradas y guitarras distorsionadas inspirada en los clásicos videos de skate de los años noventa. Ideal para entrar en ritmo desde el primer impulso, encarar rampas rápidas o mantener la adrenalina al máximo en el bowl.",
+              "canciones": [
+                "Bad Religion - You",
+                "NOFX - Linoleum",
+                "Pennywise - Bro Hymn",
+                "Millencolin - No Cigar",
+                "The Offspring - All I Want",
+                "Lagwagon - May 16",
+                "Goldfinger - Superman",
+                "Rancid - Ruby Soho",
+                "Descendents - I'm the One",
+                "Suicidal Tendencies - Institutionalized"
+              ]
+            },
+            {
+              "id": "hip-hop-boom-bap-para-street-y-lineas-tecnicas",
+              "autor": "Mauricio Gamboa",
+              "titulo": "Boom Bap & Beats Callejeros: Ritmo crudo para líneas técnicas en la calle",
+              "imagen1": "./assets/images/album1.jpg",
+              "descripcion": "Beats pesados, samples de vinilo y rimas clásicas para patinar spots urbanos, cajones y barandas con fluidez. Esta playlist está pensada para mantener la concentración y el flow constante mientras repites un truco técnico hasta plancharlo limpio.",
+              "canciones": [
+                "Gang Starr - Full Clip",
+                "A Tribe Called Quest - Electric Relaxation",
+                "Mobb Deep - Shook Ones, Pt. II",
+                "Nas - N.Y. State of Mind",
+                "Wu-Tang Clan - C.R.E.A.M.",
+                "MF DOOM - Rapp Snitch Knishes",
+                "Joey Bada$$ - Survival Tactics",
+                "Souls of Mischief - 93 'Til Infinity",
+                "Del the Funky Homosapien - Mistadobalina",
+                "Violadores del Verso - Vivir para contarlo"
+              ]
+            },
+            {
+              "id": "rock-alternativo-y-grunge-para-tardes-de-bowl",
+              "autor": "Valeria Antezana",
+              "titulo": "Garage, Grunge & Alternativo: Sonido crudo para sesiones de tarde",
+              "imagen1": "./assets/images/album1.jpg",
+              "descripcion": "Riffs pesados, bajos sucios y temas icónicos que marcaron la cultura del skateboarding callejero. Perfecta para sesiones largas entre amigos cuando cae el sol y el parlante portátil acompaña cada intento en las transiciones.",
+              "canciones": [
+                "Sonic Youth - Kool Thing",
+                "Pixies - Debaser",
+                "Nirvana - Territorial Pissings",
+                "Dinosaur Jr. - Feel the Pain",
+                "Fugazi - Waiting Room",
+                "Rage Against the Machine - Guerrilla Radio",
+                "Alice in Chains - Them Bones",
+                "Smashing Pumpkins - Cherub Rock",
+                "Queens of the Stone Age - No One Knows",
+                "Turnstile - Mystery"
+              ]
+            },
+            {
+              "id": "chill-lo-fi-y-indie-para-rodar-al-atardecer",
+              "autor": "Camila Rojas",
+              "titulo": "Cruising al Atardecer: Indie & Lo-Fi para bajar rodando sin prisa",
+              "imagen1": "./assets/images/album1.jpg",
+              "descripcion": "Una mezcla relajada con guitarras limpias, grooves suaves y atmósferas nostálgicas para cuando termina la sesión intensa y solo quieres pasear por la ciudad, bajar avenidas tranquilas o volver a casa rodando con el viento en la cara.",
+              "canciones": [
+                "Mac DeMarco - Freaking Out the Neighborhood",
+                "Tame Impala - The Less I Know the Better",
+                "Khruangbin - Time (You and I)",
+                "Mild High Club - Homage",
+                "Gorillaz - 19-2000 (Soulchild Remix)",
+                "Cuco - Lo Que Siento",
+                "Men I Trust - Show Me How",
+                "Boy Pablo - Everytime",
+                "Bakar - Hell N Back",
+                "Nujabes - Feather"
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tocadas Musicales",
+          "eventos": [
+            {
+              "id": "tocada-punk-underground-en-patio-de-sopocachi",
+              "autor": "Andrés Gómez",
+              "titulo": "Noche de punk y hardcore crudo en un patio subterráneo de Sopocachi",
+              "imagen1": "./assets/images/music1.jpg",
+              "parrafo1": "El cartel se armó con apenas una semana de anticipación mediante afiches fotocopiados y mensajes en grupos locales. Apenas cayó la noche, el patio ya estaba repleto de tablas apoyadas contra las paredes, amplificadores al límite y gente calentando el ambiente antes de que sonara el primer acorde.",
+              "imagen2": "./assets/images/tocada-sopocachi-2.jpg",
+              "imagen3": "./assets/images/tocada-sopocachi-3.jpg",
+              "parrafo2": "Cuando arrancó la banda principal el pogo se encendió de inmediato al ritmo de baterías aceleradas y coros gritados a todo pulmón. Entre tema y tema hubo espacio para improvisar un pequeño game of skate en la entrada antes de cerrar la noche con todos saltando frente al escenario.",
+              "imagen4": "./assets/images/skate2.jpg"
+            },
+            {
+              "id": "festival-al-aire-libre-junto-al-skatepark-con-bandas-locales",
+              "autor": "Mauricio Gamboa",
+              "titulo": "Tarde de skate y bandas en vivo al borde de las rampas con entrada libre",
+              "imagen1": "./assets/images/tocada-parque-1.jpg",
+              "parrafo1": "Instalamos una tarima desmontable justo al costado de la zona de street y conectamos los equipos para acompañar toda la sesión de la tarde con música en vivo. Cinco bandas de ska punk, grunge y rap local se turnaron cada cuarenta minutos sin dejar que bajara la intensidad.",
+              "imagen2": "./assets/images/tocada-parque-2.jpg",
+              "imagen3": "./assets/images/tocada-parque-3.jpg",
+              "parrafo2": "La sincronía entre los trucos planchados en el riel y los solos de guitarra hizo que el público rodeara tanto la pista como el escenario. Fue una de esas jornadas autogestionadas donde la música y el patín se fusionaron de forma natural hasta que cayó la noche.",
+              "imagen4": "./assets/images/imagenSkate1.jpg"
+            },
+            {
+              "id": "tocada-benefica-por-aniversario-de-crew-local",
+              "autor": "Valeria Antezana",
+              "titulo": "Tocada aniversario con micrófono abierto, fanzines y bandas de la vieja guardia",
+              "imagen1": "./assets/images/tocada-aniversario-1.jpg",
+              "parrafo1": "Para celebrar cinco años de salir a filmar juntos por las calles de La Paz, organizamos una tocada nocturna en un galpón cultural donde además se estrenó un clip inédito de la crew. El lugar se llenó de amigos, fotógrafos y músicos que siempre apoyaron la escena independiente.",
+              "imagen2": "./assets/images/tocada-aniversario-2.jpg",
+              "imagen3": "./assets/images/tocada-aniversario-3.jpg",
+              "parrafo2": "La noche cerró con un set sorpresa donde varios skaters subieron a cantar los clásicos del skate punk noventero, dejando los amplificadores vibrando y una colección de stickers pegados por todo el local.",
+              "imagen4": "./assets/images/skate2.jpg"
+            },
+            {
+              "id": "sesiones-acusticas-y-hip-hop-en-vivo-en-plaza-centrica",
+              "autor": "Joaquín Peñaranda",
+              "titulo": "Tarde de freestyle, beats en vivo y líneas de suelo plano en la plaza",
+              "imagen1": "./assets/images/tocada-plaza-1.jpg",
+              "parrafo1": "Llevamos una controladora portátil, micrófonos y un par de monitores a batería para armar una tocada callejera sin necesidad de escenario formal. Mientras los MCs improvisaban rimas sobre beats boom bap, otros aprovechaban el piso liso para encadenar trucos técnicos.",
+              "imagen2": "./assets/images/tocada-plaza-2.jpg",
+              "imagen3": "./assets/images/tocada-plaza-3.jpg",
+              "parrafo2": "Los transeúntes se detenían a mirar el espectáculo improvisado y varios se quedaron hasta el final apoyando el movimiento independiente, demostrando que basta un buen sonido y ganas de compartir para prender cualquier spot.",
+              "imagen4": "./assets/images/imagenSkate1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Glosario",
+      "subcategorias":[
+        {
+          "nombre": "Expresiones",
+          "eventos":[
+            {
+              "id": "planchar-un-truco",
+              "autor": "SoulSkate",
+              "titulo": "Planchar (o bajar) un truco",
+              "descripcion": "Aterrizar un truco de manera limpia, estable y con ambos pies sobre los tornillos de la tabla sin tocar el suelo con las manos ni perder el equilibrio al seguir rodando.",
+              "imagen1": "./assets/images/glosario-planchar.jpg"
+            },
+            {
+              "id": "hacer-pop",
+              "autor": "SoulSkate",
+              "titulo": "Tener buen pop",
+              "descripcion": "Golpear con fuerza y rapidez la cola (tail) de la tabla contra el suelo para lograr que rebote alto en el aire antes de ejecutar un salto o giro.",
+              "imagen1": "./assets/images/glosario-pop.jpg"
+            },
+            {
+              "id": "poser",
+              "autor": "SoulSkate",
+              "titulo": "Poser",
+              "descripcion": "Persona que adopta la estética, la ropa o carga una tabla de skate únicamente por moda o apariencia, pero sin tener interés real en aprender a patinar ni respetar la cultura del spot.",
+              "imagen": "./assets/images/glosario-poser.jpg"
+            },
+            {
+              "id": "patinar-en-mongo",
+              "autor": "SoulSkate",
+              "titulo": "Patinar en mongo",
+              "descripcion": "Impulsarse dejando el pie trasero sobre la tabla y empujando el suelo con el pie delantero. Se considera una técnica incómoda que dificulta acomodar los pies rápido antes de un truco.",
+              "imagen": "./assets/images/glosario-mongo.jpg"
+            },
+            {
+              "id": "un-spot",
+              "autor": "SoulSkate",
+              "titulo": "Spot",
+              "descripcion": "Cualquier lugar de la calle o espacio público (gradas, barandas, cajones, bordillos o bajadas) que tiene las condiciones ideales para patinar y grabar trucos.",
+              "imagen": "./assets/images/glosario-spot.jpg"
+            },
+            {
+              "id": "hacer-sketchy",
+              "autor": "SoulSkate",
+              "titulo": "Caer sketchy",
+              "descripcion": "Aterrizar un truco de forma tambaleante, desprolija o casi perdiendo el control, logrando salvar la caída por muy poco sin llegar a bajar los pies al piso.",
+              "imagen": "./assets/images/glosario-sketchy.jpg"
+            },
+            {
+              "id": "credit-card",
+              "autor": "SoulSkate",
+              "titulo": "Credit Card",
+              "descripcion": "Golpe doloroso que ocurre cuando la tabla se pone vertical en el aire y el skater aterriza directamente con la entrepierna sobre el canto del tail o del nose.",
+              "imagen": "./assets/images/glosario-creditcard.jpg"
+            }
+          ]
+        },
+        {
+          "nombre": "Trucos de Skate",
+          "eventos": [
+            {
+              "id": "ollie",
+              "autor": "SoulSkate",
+              "titulo": "Ollie",
+              "descripcion": "El truco fundamental del skateboarding moderno. Consiste en saltar junto con la tabla sin agarrarla con las manos, golpeando con fuerza el tail contra el suelo y raspando la lija hacia adelante con el pie delantero para nivelarla en el aire.",
+              "imagen": "./assets/images/truco-ollie.jpg",
+              "videos": [
+                "./assets/videos/ollie-demo-1.mp4",
+                "./assets/videos/ollie-demo-2.mp4",
+                "./assets/videos/ollie-demo-3.mp4"
+              ]
+            },
+            {
+              "id": "kickflip",
+              "autor": "SoulSkate",
+              "titulo": "Kickflip",
+              "descripcion": "Variación aérea del ollie en la que el skater patea el borde lateral de la tabla con la punta del pie delantero para hacerla girar 360 grados sobre su eje longitudinal antes de atraparla con ambos pies en el aire.",
+              "imagen": "./assets/images/truco-kickflip.jpg",
+              "videos": [
+                "./assets/videos/kickflip-demo-1.mp4",
+                "./assets/videos/kickflip-demo-2.mp4",
+                "./assets/videos/kickflip-demo-3.mp4"
+              ]
+            },
+            {
+              "id": "heelflip",
+              "autor": "SoulSkate",
+              "titulo": "Heelflip",
+              "descripcion": "Similar al kickflip, pero la tabla gira en sentido opuesto al patear el borde exterior hacia adelante usando el talón del pie delantero en lugar de la punta.",
+              "imagen": "./assets/images/truco-heelflip.jpg",
+              "videos": [
+                "./assets/videos/heelflip-demo-1.mp4",
+                "./assets/videos/heelflip-demo-2.mp4",
+                "./assets/videos/heelflip-demo-3.mp4"
+              ]
+            },
+            {
+              "id": "pop-shuvit",
+              "autor": "SoulSkate",
+              "titulo": "Pop Shuvit",
+              "descripcion": "Truco en el que la tabla gira 180 grados de forma horizontal bajo los pies del skater sin voltearse boca abajo, impulsada por un barrido rápido del pie trasero tras hacer pop.",
+              "imagen": "./assets/images/truco-popshuvit.jpg",
+              "videos": [
+                "./assets/videos/popshuvit-demo-1.mp4",
+                "./assets/videos/popshuvit-demo-2.mp4",
+                "./assets/videos/popshuvit-demo-3.mp4"
+              ]
+            },
+            {
+              "id": "boardslide",
+              "autor": "SoulSkate",
+              "titulo": "Boardslide",
+              "descripcion": "Truco de deslizamiento (slide) donde el skater salta sobre una baranda o bordillo y desliza la parte central de la madera de la tabla perpendicular al obstáculo.",
+              "imagen": "./assets/images/truco-boardslide.jpg",
+              "videos": [
+                "./assets/videos/boardslide-demo-1.mp4",
+                "./assets/videos/boardslide-demo-2.mp4",
+                "./assets/videos/boardslide-demo-3.mp4"
+              ]
+            },
+            {
+              "id": "50-50-grind",
+              "autor": "SoulSkate",
+              "titulo": "50-50 Grind",
+              "descripcion": "El grind más clásico: consiste en saltar hacia un borde o riel y encajar ambos ejes (trucks) metálicos sobre el canto para deslizar en línea recta hasta el final.",
+              "imagen": "./assets/images/truco-5050.jpg",
+              "videos": [
+                "./assets/videos/5050-demo-1.mp4",
+                "./assets/videos/5050-demo-2.mp4",
+                "./assets/videos/5050-demo-3.mp4"
+              ]
+            },
+            {
+              "id": "360-flip",
+              "autor": "SoulSkate",
+              "titulo": "360 Flip (Tre Flip)",
+              "descripcion": "Combinación técnica de un 360 pop shuvit y un kickflip simultáneos. La tabla realiza una rotación completa de 360 grados en el plano horizontal mientras gira sobre sí misma antes de ser atrapada en el aire.",
+              "imagen": "./assets/images/truco-treflip.jpg",
+              "videos": [
+                "./assets/videos/treflip-demo-1.mp4",
+                "./assets/videos/treflip-demo-2.mp4",
+                "./assets/videos/treflip-demo-3.mp4"
+              ]
+            },
+            {
+              "id": "manual",
+              "autor": "SoulSkate",
+              "titulo": "Manual",
+              "descripcion": "Truco de equilibrio continuo en el que el skater rueda apoyado únicamente sobre las dos ruedas traseras (o delanteras en nose manual) sin que el tail ni el nose toquen el suelo.",
+              "imagen": "./assets/images/truco-manual.jpg",
+              "videos": [
+                "./assets/videos/manual-demo-1.mp4",
+                "./assets/videos/manual-demo-2.mp4",
+                "./assets/videos/manual-demo-3.mp4"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SoulSkate</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
     <link rel="stylesheet" href="./assets/css/styles.css">
-    <script src="assets/js/app.js" defer></script> 
+    <script src="assets/js/mainMenu.js" defer></script> 
 </head>
 <body>
     <div class="container">
@@ -15,32 +16,61 @@
             </section>
             <nav class="main-navegation">
                 <ul class="main-menu">
+                    <!-- Fails -->
                     <li class="menu-item">
-                        <button class="menu-toggle" type="button" aria-expanded="true" aria-controls="main-navigation" aria-label="Cerrar menú">
+                        <button class="menu-toggle" type="button" aria-expanded="false">
                             <p>Fails</p>
-                            <img src="./assets/images/stat_minus_1_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" width="24" height="24">
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
                         </button>
+                            <ul class="submenu">
+                                <li><a href="#accidentes">Accidentes</a></li>
+                                <li><a href="#trucos-arriesgados">Trucos Arriesgados</a></li>
+                                <li><a href="#errores-inicio">Errores de inicio</a></li>
+                            </ul>
                     </li>
 
+                    <!-- Movidas -->
                     <li class="menu-item">
-                        <button class="menu-toggle" type="button">
-                            <p>Anécdotas</p>
-                            <img src="./assets/images/stat_minus_1_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" width="24" height="24">
+                        <button class="menu-toggle" type="button" aria-expanded="false">
+                            <p>Movidas</p>
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
                         </button>
+                        <ul class="submenu">
+                            <li><a href="#reuniones">Reuniones Pasadas</a></li>
+                            <li class="submenu-item">
+                            <button class="submenu-toggle" type="button" aria-expanded="false">
+                                <span>SkateParks</span>
+                                <i class="ph ph-caret-down" aria-hidden="true"></i>
+                            </button>
+                            <ul class="submenu-nested">
+                                <li><a href="#pura-pura">Pura Pura</a></li>
+                                <li><a href="#6-de-agosto">6 de Agosto</a></li>
+                                <li><a href="#avenida-del-poeta">Avenida del Poeta</a></li>
+                            </ul>
+                            </li>
+                        </ul>
                     </li>
 
+                    <!-- Música -->
                     <li class="menu-item">
-                        <button class="menu-toggle" type="button">
-                            <p>Música</p>
-                            <img src="./assets/images/stat_minus_1_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" width="24" height="24">
-                        </button>
+                    <button class="menu-toggle" type="button" aria-expanded="false">
+                        <p>Música</p>
+                        <i class="ph ph-caret-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="submenu">
+                        <li><a href="#playlists">Playlists de Spotify</a></li>
+                        <li><a href="#tocadas">Tocadas Musicales</a></li>
+                    </ul>
                     </li>
-
                     <li class="menu-item">
-                        <button class="menu-toggle" type="button">
-                            <p>Glosario</p>
-                            <img src="./assets/images/stat_minus_1_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="" width="24" height="24">
-                        </button>
+                    <button class="menu-toggle" type="button" aria-expanded="false">
+                        <p>Glosario</p>
+                        <i class="ph ph-caret-down" aria-hidden="true"></i>
+                    </button>
+                    <ul class="submenu">
+                        <li><a href="#expresiones">Expresiones</a></li>
+                        <li><a href="#trucos-skate">Trucos de Skate</a></li>
+                    </ul>
                     </li>
                 </ul>
             </nav>
@@ -62,66 +92,7 @@
                 <header>
                     <h3>Lo más destacado:</h3>
                 </header>
-                <div class="list-of-img">
-                    <article class="skate-card">
-                        <header class="card-category">
-                        <h3>Fails</h3>
-                        </header>
-                        <div class="card-image">
-                            <img src="./assets/images/nick-mollenbeck-GXSia9SAGTI-unsplash.jpg" alt="Truco de skate">
-                        </div>
-                        <div class="card-author">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
-                                <circle cx="12" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
-                                <path d="M6.5 19a6.5 6.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
-                            <span>Peter Beherens</span>
-                        </div>
-                        <p class="card-title">
-                        La vez que me rompí el brazo por un truco de skate
-                        </p>
-                    </article>
-
-                    <!-- Card 2 -->
-                    <article class="skate-card">
-                        <header class="card-category">
-                        <h3>Glosario</h3>
-                        </header>
-                        <div class="card-image">
-                            <img src="./assets/images/nick-mollenbeck-GXSia9SAGTI-unsplash.jpg" alt="Drops-In">
-                        </div>
-                        <div class="card-author">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
-                                <circle cx="12" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
-                                <path d="M6.5 19a6.5 6.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
-                        <span>SoulSkate</span>
-                        </div>
-                        <p class="card-title">Drops-In</p>
-                    </article>
-
-                    <!-- Card 3 -->
-                    <article class="skate-card">
-                        <header class="card-category">
-                        <h3>Anécdotas</h3>
-                        </header>
-                        <div class="card-image">
-                            <img src="./assets/images/nick-mollenbeck-GXSia9SAGTI-unsplash.jpg" alt="Noche de Spots">
-                        </div>
-                        <div class="card-author">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
-                                <circle cx="12" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
-                                <path d="M6.5 19a6.5 6.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
-                            <span>Pablo Ramirez</span>
-                        </div>
-                        <p class="card-title">Noche de Spots</p>
-                    </article>
-
-                </div>
+                <div class="lista-experiencias"></div>
             </section>
         </main>
     </div>
@@ -130,9 +101,8 @@
         <div class="footer-content">
 
             <section class="footer-info">
-                <h2>Taller de Diseño Digital 1</h2>
                 <p>
-                    Apoyando la escena local de La Paz.
+                    Apoyando la escena local de La Paz, únete a la crew
                 </p>
                 <p>
                     Asfalto, madera y uretano desde 2026

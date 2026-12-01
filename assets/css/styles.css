@@ -56,57 +56,180 @@
     --title-h1:var(--s32);
 
 }
-.site-header{
+.site-header {
     background-color: var(--bg_header);
     color: var(--stroke);
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    position: sticky;
+    top: 0;
+    left: 0;
     width: 100%;
-    
+    z-index: 1000;
 }
 
-.site-header h1{
+.site-header h1 {
     font-family: var(--font_principal);
     font-size: 95px;
     font-weight: normal;
 }
 
-.site-header section{
+.site-header section {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 100%;
+    height: 150px;
     align-self: stretch;
 }
 
-.site-header .main-navegation{
+.site-header .main-navegation {
     background-color: var(--navColor);
     display: flex;
     justify-content: center;
     align-items: center;
     padding: var(--s8) 0;
-    gap: auto;
     align-self: stretch;
 }
 
-ul{
-    
+.site-header .main-menu {
     display: flex;
-    justify-content: space-between; 
-    gap: 80px;    
-    
+    justify-content: space-between;
+    gap: 80px;
 }
 
-.site-header .main-menu .menu-item button{ 
+.site-header .main-menu .menu-item {
+    position: relative;
+}
+
+/* Botones principales (Fails, Movidas, Música, Glosario) */
+.site-header .main-menu .menu-item > .menu-toggle {
     font-size: var(--nav_menu-pc);
-    display: inline-flex;   
-    align-items:center;     
-    justify-content: center; 
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--s8);
     background-color: transparent;
     color: var(--accent);
     border: none;
     font-family: var(--font_secundaria);
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.site-header .main-menu .menu-item > .menu-toggle:hover {
+    transform: translateY(-0.25rem);
+    color: var(--stroke);
+}
+
+.menu-toggle i {
+    transition: transform 0.25s ease;
+}
+
+.menu-item.active > .menu-toggle i {
+    transform: rotate(180deg);
+}
+
+/*========================================================
+                    Submenú Nivel 1 (Dropdown)
+==========================================================*/
+.submenu {
+    display: none;
+    position: absolute;
+    top: calc(100% + var(--s8));
+    left: 0;
+    background-color: var(--navColor);
+    list-style: none;
+    padding: var(--s16) var(--s24);
+    min-width: 260px;
+    z-index: 1001;
+}
+
+.menu-item.active .submenu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: var(--s16);
+}
+
+.submenu > li > a {
+    color: var(--accent);
+    text-decoration: none;
+    font-family: var(--font_secundaria);
+    font-size: var(--p_seccion_pc);
+    font-weight: lighter;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: var(--s8);
+    transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.submenu > li > a:hover {
+    color: var(--stroke);
+    transform: translateX(6px);
+}
+
+/*========================================================
+                    Submenú Nivel 2 (SkateParks)
+==========================================================*/
+.site-header .main-menu .submenu-item .submenu-toggle {
+    font-size: var(--p_seccion_pc);
+    font-weight: 300;
+    color: var(--accent);
+    background-color: transparent;
+    border: none;
+    font-family: var(--font_secundaria);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s8);
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.site-header .main-menu .submenu-item .submenu-toggle:hover {
+    color: var(--stroke);
+    transform: translateX(6px);
+}
+
+.submenu-item .submenu-toggle i {
+    transition: transform 0.25s ease;
+}
+
+.submenu-item.active .submenu-toggle i {
+    transform: rotate(180deg);
+}
+
+.submenu-nested {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--s8);
+    padding-left: var(--s24);
+    margin-top: var(--s8);
+}
+
+.submenu-item.active .submenu-nested {
+    display: flex;
+}
+
+.submenu-nested li a {
+    color: var(--accent);
+    text-decoration: none;
+    font-family: var(--font_secundaria);
+    font-size: 26px;
+    font-weight: 300;
+    white-space: nowrap;
+    display: block;
+    transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.submenu-nested li a:hover {
+    color: var(--stroke);
+    transform: translateX(6px);
 }
 
 img{
@@ -115,7 +238,7 @@ img{
 }
 
 main{
-    padding: var(--s8) var(--s64);
+    padding: var(--s8) var(--s72);
 }
 
 .container{
@@ -125,7 +248,7 @@ main{
 .description {
     background-color: var(--mainBackground); 
     width: 100%;
-    padding: var(--s72) 0;
+    padding: 232px 0;
     box-sizing: border-box;
     display: flex;
     align-items: center;
@@ -150,7 +273,7 @@ main{
     color: var(--primary);
     font-size: var(--p_seccion_pc);
     font-weight: lighter;
-    max-width:700px;
+    max-width: 700px;
     flex: 1;
 }
 
@@ -162,38 +285,42 @@ main{
     padding: var(--s16) 0;
 }
 
-.content-section .list-of-img{
+.content-section .lista-experiencias {
     font-family: var(--font_secundaria);
     font-weight: lighter;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--s40); 
+    align-items: start;
 }
 
+/* 2. Tarjeta adaptable al ancho de su columna y al largo de su título */
 .skate-card {
     background-color: var(--accent);
-    padding: var(--s8) var(--s8);
-    width: 480px;
-    height: 570px;
+    padding: var(--s16);
+    width: 100%; 
+    height: auto;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
     gap: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    cursor: pointer;
 }
-.skate-card:hover{
+
+.skate-card:hover {
     color: var(--accent);
     background-color: var(--bg_header);
     transform: translateY(-0.50rem);
-    
 }
 
-.skate-card:hover .card-category h3,
+.skate-card:hover .card-experiencia h3,
 .skate-card:hover .card-author,
 .skate-card:hover .card-title {
     color: var(--accent);
 }
 
-.card-category h3 {
+.card-experiencia h3 {
     color: var(--bg_header);
     font-family: var(--font_secundaria);
     font-size: var(--nav_menu-pc);
@@ -202,6 +329,15 @@ main{
     margin: 0;
 }
 
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    height: 100%;
+}
 
 .card-image {
     width: 100%;
@@ -227,12 +363,6 @@ main{
     margin-top: 2px;
 }
 
-.card-author svg {
-    width: 26px;
-    height: 26px;
-    flex-shrink: 0;
-}
-
 .card-title {
     color: var(--bg_header);
     font-family: var(--font_secundaria);
@@ -242,7 +372,14 @@ main{
     margin: 4px 0 0;
 }
 
-footer{
-    background-color: var(--bg_header);
-
+footer p{
+    background-color: var(--navColor);
+    font-family: var(--font_secundaria);
+    color: var(--primary);
+    font-size: var(--p_seccion_pc);
+    font-weight: lighter;
+    display: flex;
+    flex: 1;
+    justify-content: center;
 }
+
