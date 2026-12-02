@@ -30,9 +30,14 @@
     /*========================================================
                     Fonts size
     ==========================================================*/
+    /*==============================
+            Desktop
+    =================================*/
     --p_seccion_pc: 31px;
     --Title_M_pc: 61px;
     --nav_menu-pc: 39px;
+    --subtitle-button: 49px;
+    
 
     /*========================================================
                     Variables spacers
@@ -47,13 +52,6 @@
     --s64: 64px;
     --s72: 72px;
 
-
-
-    /*Semantics*/
-    --gap-nav: var(--s16);
-    --btn-padding-x: var(--s40);
-    --btn-padding-y: var(--s16);
-    --title-h1:var(--s32);
 
 }
 .site-header {
@@ -232,11 +230,6 @@
     transform: translateX(6px);
 }
 
-img{
-    width: 30%;
-    height: 20%;
-}
-
 main{
     padding: var(--s8) var(--s72);
 }
@@ -252,7 +245,8 @@ main{
     box-sizing: border-box;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
+    gap: var(--s72);
 }
 
 .description header {
@@ -372,14 +366,355 @@ main{
     margin: 4px 0 0;
 }
 
-footer p{
+footer {
     background-color: var(--navColor);
     font-family: var(--font_secundaria);
     color: var(--primary);
     font-size: var(--p_seccion_pc);
     font-weight: lighter;
     display: flex;
-    flex: 1;
+    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: var(--s16);
+    padding: var(--s24) 0;
 }
 
+footer svg {
+    width: 80px;
+    height: 80px;
+}
+
+footer svg text {
+    font-family: var(--font_principal);
+    font-size: 80px;
+    font-weight: normal;
+    fill: var(--stroke);
+}
+
+.btn-flotante-chat {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 1000;
+
+    width: 160px;
+    height: 160px;
+    background-color: var(--stroke);
+    color:var(--bg_header);
+    border: 4px solid var(--bg_header);
+    border-radius: var(--s8);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-flotante-chat i {
+    font-size: 80px;
+    color:var(--bg_header);
+    
+}
+
+.btn-flotante-chat:hover {
+    transform: translateY(-3px);
+
+}
+
+.modal-discord {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 90%;
+    max-width: 824px;
+    height: fit-content;
+    border: none;
+    padding: 0;
+    background-color: var(--bg_header);
+    color: var(--primary);
+    
+}
+
+.modal-discord::backdrop {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+.modal-discord-contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 32px;
+    gap: 24px;
+}
+
+.modal-discord-titulo {
+    color: var(--stroke);
+    font-family: var(--font_secundaria);
+    font-size: var(--Title_M_pc);
+    font-weight: bolder;
+    margin: 0;
+    line-height: 1.1;
+}
+
+.modal-discord-texto {
+    color: var(--primary);
+    font-family: var(--font_secundaria);
+    font-size: var(--p_seccion_pc);
+    font-weight: lighter;
+    line-height: 1.45;
+    max-width: 340px;
+    margin: 0;
+}
+
+.btn-unirse-discord {
+    display: inline-block;
+    background-color: var(--primary);
+    color: var(--bg_header);
+    font-family: var(--font_secundaria);
+    font-size: var(--subtitle-button);
+    font-weight: bolder;
+    text-decoration: none;
+    padding: var(--s16) var(--s72);
+    border-radius: var(--s16);
+    width: min(60%, 100%);
+    margin: 0 auto;
+    box-sizing: border-box;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-unirse-discord:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+@keyframes subirModal {
+    from {
+        opacity: 0;
+        transform: translateY(45px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes aparecerFondo {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Se activa automáticamente al abrirse con showModal() */
+.modal-discord[open] {
+    animation: subirModal 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.modal-discord[open]::backdrop {
+    animation: aparecerFondo 0.3s ease forwards;
+}
+
+.btn-hamburguesa {
+    display: none;
+}
+
+.header-top {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    :root {
+        --p_seccion-movil: 20px;
+        --Title_M_movil: 31px;
+        --nav_menu-movil: 25px;
+    }
+
+    /* Quitar el padding gigante de escritorio */
+    main {
+        padding: 0 20px 32px;
+    }
+
+    /* Cabecera móvil */
+    .site-header .h1 {
+        display: none;
+    }
+
+    .header-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        padding: 14px 20px;
+    }
+
+    .btn-hamburguesa {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: none;
+        border: none;
+        color: var(--stroke);
+        font-size: 39px;
+        padding: 0;
+        cursor: pointer;
+    }
+
+    .header-top .logo {
+        font-family: var(--font_principal);
+        font-size: 39px;
+        color: var(--stroke);
+        text-decoration: none;
+        line-height: 1;
+    }
+
+    /* Menú desplegable */
+    .site-header .main-navegation {
+        display: none;
+        width: 100%;
+        background-color: var(--navColor);
+        padding: 16px 20px 24px;
+    }
+
+    .site-header .main-navegation.abierto {
+        display: block;
+    }
+
+    .site-header .main-menu {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        width: 100%;
+    }
+
+    .site-header .main-menu .menu-item {
+        width: 100%;
+    }
+
+    .site-header .main-menu .menu-item > .menu-toggle {
+        font-size: var(--nav_menu-movil);
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    /* Submenús en móvil en formato acordeón */
+    .submenu {
+        position: static;
+        background-color: transparent;
+        margin-top: 8px;
+        padding: 4px 0 4px 16px;
+        min-width: unset;
+        width: 100%;
+    }
+
+    .submenu > li > a,
+    .site-header .main-menu .submenu-item .submenu-toggle {
+        font-size: 20px;
+    }
+
+    .submenu-nested li a {
+        font-size: 18px;
+    }
+
+    /* Título y descripción apilados verticalmente */
+    .description {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 24px 0 16px;
+        gap: 16px;
+    }
+
+    .description header,
+    .description p {
+        max-width: 100%;
+        flex: none;
+    }
+
+    .description header h2 {
+        font-size: var(--Title_M_movil);
+        text-align: center;
+        line-height: 1.1;
+    }
+
+    .description p {
+        font-size: var(--p_seccion-movil);
+        text-align: left;
+        line-height: 1.35;
+    }
+
+    /* Subtítulo "Lo más destacado:" */
+    .content-section {
+        padding: 0;
+    }
+
+    .content-section h3 {
+        font-size: var(--nav_menu-movil);
+        padding: 12px 0 16px;
+    }
+
+    /* Tarjetas en 1 sola columna */
+    .content-section .lista-experiencias {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .skate-card {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .card-experiencia h3 {
+        font-size: var(--p_seccion-movil);
+    }
+
+    .card-author,
+    .card-title {
+        font-size: var(--p_seccion-movil);
+        font-weight: lighter;
+    }
+
+    /* Footer */
+    footer {
+        font-size: var(--p_seccion-movil);
+        padding: 24px 20px;
+    }
+
+    footer svg {
+        width: 56px;
+        height: 56px;
+    }
+
+    /* Botón flotante y modal */
+    .btn-flotante-chat {
+        width: 60px;
+        height: 60px;
+        bottom: 32px;
+        right: 16px;
+        border-width: 3px;
+    }
+
+    .btn-flotante-chat i {
+        font-size: 30px;
+    }
+
+    .modal-discord-titulo {
+        font-size: 30px;
+    }
+
+    .modal-discord-texto {
+        font-size: 18px;
+    }
+
+    .btn-unirse-discord {
+        font-size: 22px;
+        padding: 12px 24px;
+        width: 100%;
+    }
+}

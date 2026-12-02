@@ -1,0 +1,532 @@
+.site-header .h1 h1,
+.site-header .h1 h1 a,
+.site-header .h1 h1 a:visited,
+.site-header .h1 h1 a:hover,
+.site-header .h1 h1 a:active {
+    color: var(--stroke);
+    text-decoration: none;
+}
+
+.detalle-hero,
+.fila-imagen-chica,
+.detalle-imagen-ancha {
+    margin: 0;
+    overflow: hidden;
+    background-color: var(--primary);
+}
+
+.detalle-hero {
+    width: 100%;
+    height: 660px;
+}
+
+.detalle-main {
+    background-color: #555555;
+    padding: var(--s40) 8%;
+    font-family: var(--font_secundaria);
+    color: var(--primary);
+    display: flex;
+    flex-direction: column;
+    gap: var(--s40);
+}
+
+/* Fila superior: Título + Reproductor */
+.detalle-top-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--s40);
+    align-items: start;
+}
+
+.detalle-titulo-col h1 {
+    color: var(--stroke);
+    font-size: var(--Title_M_pc);
+    font-weight: bolder;
+    line-height: 1.15;
+    width: 100%;
+    margin: 0 0 var(--s8);
+}
+
+.detalle-autor {
+    color: var(--accent);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+
+.detalle-audio-col {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s8);
+}
+
+.audio-label {
+    color: var(--accent);
+    font-size: var(--nav_menu-pc);
+    font-weight: bold;
+    margin: 0;
+}
+
+.custom-audio-player {
+    background-color: var(--bg_header);
+    border-radius: 999px;
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.audio-play-btn {
+    background: none;
+    border: none;
+    color: var(--accent);
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+}
+
+.audio-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 4px;
+    background: var(--accent);
+    border-radius: 4px;
+    outline: none;
+    cursor: pointer;
+}
+
+.audio-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+    cursor: pointer;
+}
+
+/* Filas de 2 columnas (Figure chico + Texto y viceversa) */
+.detalle-fila-mixta {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: var(--s40);
+    align-items: center;
+}
+
+.detalle-fila-mixta.fila-invertida {
+    grid-template-columns: 1.2fr 1fr;
+}
+
+.fila-imagen-chica {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+}
+
+.fila-texto p {
+    font-size: var(--p_seccion_pc);
+    font-weight: lighter;
+    line-height: 1.65;
+    margin: 0;
+    color: var(--primary);
+}
+
+/* Figure panorámico ancho */
+.detalle-imagen-ancha {
+    width: 100%;
+    height: 360px;
+}
+
+/* Todas las imágenes dentro de figure cubren el contenedor sin deformarse */
+.detalle-hero img,
+.fila-imagen-chica img,
+.detalle-imagen-ancha img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* =========================================
+   DISTRIBUCIÓN VISTA DE PLAYLIST DE SPOTIFY
+   ========================================= */
+
+.detalle-main.modo-playlist {
+    min-height: 75vh;
+    justify-content: center;
+    padding: var(--s40) 10%;
+}
+
+.playlist-vista {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.playlist-titulo {
+    color: var(--stroke);
+    font-size: var(--Title_M_pc);
+    font-weight: bolder;
+    text-align: center;
+    padding:0 0  var(--s72) 0;
+    width: 100%;
+    margin: 0;
+}
+
+.playlist-cta-bloque {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+}
+
+.playlist-subtitulo {
+    color: var(--accent);
+    font-size: var(--nav_menu-pc);
+    padding: var(--s72);
+    font-weight: bold;
+    margin: 0;
+    text-align: left;
+}
+
+.btn-spotify-playlist {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary);
+    color: var(--bg_header);
+    font-family: var(--font_secundaria);
+    font-size: var(--subtitle-button);
+    font-weight: bolder;
+    text-decoration: none;
+    padding: var(--s16) var(--s72);
+    border-radius: var(--s16);
+    width: min(60%, 100%);
+    margin: 0 auto;
+    box-sizing: border-box;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-spotify-playlist:hover {
+    background-color: var(--bg_header);
+    color: var(--stroke);
+    transform: translateY(-3px);
+}
+
+.playlist-descripcion {
+    color: var(--primary);
+    font-size: var(--p_seccion_pc);
+    font-weight: lighter;
+    line-height: 1.5;
+    text-align: center;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.playlist-inferior-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: var(--s40);
+    align-items: center;
+    margin-top: 8px;
+}
+
+.playlist-cover {
+    margin: 0;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: var(--primary);
+}
+
+.playlist-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.playlist-tracklist {
+    list-style-type: circle;
+    padding-left: 22px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: var(--primary);
+    font-size: var(--p_seccion_pc);
+    font-weight: lighter;
+    line-height: 1.4;
+}
+
+/* =========================================
+   DISTRIBUCIÓN VISTA DE EXPRESIONES (GLOSARIO)
+   ========================================= */
+
+.detalle-main.modo-expresion {
+    padding: var(--s40) 8%;
+}
+
+.expresion-vista {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s40);
+    width: 100%;
+}
+
+.expresion-superior-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--s40);
+    align-items: start;
+}
+
+.expresion-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s24);
+}
+
+.expresion-titulo {
+    color: var(--stroke);
+    font-size: var(--Title_M_pc);
+    font-weight: bolder;
+    width: 100%;
+    margin: 0;
+}
+
+.expresion-definicion {
+    list-style-type: circle;
+    padding-left: 22px;
+    margin: 0;
+    color: var(--primary);
+    font-size: var(--p_seccion_pc);
+    font-weight: lighter;
+    line-height: 1.6;
+}
+
+.expresion-imagen {
+    margin: 0;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color:var(--primary);
+}
+
+.expresion-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.expresion-relacionadas {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s16);
+}
+
+.expresion-subtitulo {
+    color: var(--accent);
+    font-size: var(--nav_menu-pc);
+    font-weight: bold;
+    margin: 0;
+    text-align: left;
+}
+
+.expresion-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--s24);
+}
+
+/* Contenedores de video para el apartado de Trucos */
+.truco-video-box {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+}
+
+.truco-video-box iframe,
+.truco-video-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border: none;
+}
+
+/* =========================================
+   ADAPTACIÓN MÓVIL DETALLE (MAX-WIDTH: 768PX)
+   ========================================= */
+@media (max-width: 768px) {
+    /* Imagen Hero superior */
+    .detalle-hero {
+        height: 240px;
+    }
+
+    /* Contenedor principal */
+    .detalle-main,
+    .detalle-main.modo-playlist,
+    .detalle-main.modo-expresion {
+        padding: 24px 20px 36px;
+        gap: 24px;
+    }
+
+    /* Fila 1: Título centrado + Autor + Audio */
+    .detalle-top-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .detalle-titulo-col h1 {
+        font-size: 30px;
+        text-align: center;
+        line-height: 1.1;
+        margin-bottom: 10px;
+    }
+
+    .detalle-autor {
+        text-align: center;
+        font-size: 16px;
+        color: var(--primary);
+    }
+
+    .audio-label {
+        font-size: 22px;
+    }
+
+    /* Filas mixtas (Imagen + Texto en 1 columna) */
+    .detalle-fila-mixta,
+    .detalle-fila-mixta.fila-invertida {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    /* En la fila invertida, sube la imagen arriba del párrafo */
+    .detalle-fila-mixta.fila-invertida .fila-imagen-chica {
+        order: -1;
+    }
+
+    .fila-imagen-chica,
+    .detalle-imagen-ancha {
+        width: 100%;
+        height: 230px;
+        aspect-ratio: auto;
+    }
+
+    .fila-texto p {
+        font-size: 18px;
+        line-height: 1.4;
+        text-align: left;
+    }
+
+    /* Ocultar la 5ta imagen en móvil según diseño */
+    #bloque-imagen5 {
+        display: none;
+    }
+
+    /* =========================================
+       MODO PLAYLIST EN MÓVIL
+       ========================================= */
+    .detalle-main.modo-playlist {
+        justify-content: flex-start;
+        padding: 24px 20px 40px;
+    }
+
+    .playlist-vista {
+        gap: 20px;
+    }
+
+    .playlist-titulo {
+        font-size: 32px;
+        text-align: center;
+        line-height: 1.1;
+        padding: 0;
+        margin-bottom: 4px;
+    }
+
+    .playlist-cta-bloque {
+        gap: 12px;
+    }
+
+    .playlist-subtitulo {
+        font-size: 22px;
+        padding: 0;
+        text-align: left;
+    }
+
+    .btn-spotify-playlist {
+        font-size: 26px;
+        font-weight: bolder;
+        padding: 14px 24px;
+        border-radius: 12px;
+        width: 92%;
+        margin: 0 auto;
+    }
+
+    .playlist-descripcion {
+        font-size: 18px;
+        line-height: 1.35;
+        text-align: left;
+        max-width: 100%;
+        margin: 4px 0;
+    }
+
+    .playlist-inferior-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        margin-top: 0;
+    }
+
+    .playlist-cover {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+    }
+
+    .playlist-tracklist {
+        list-style-type: circle;
+        padding-left: 20px;
+        gap: 8px;
+        font-size: 18px;
+        line-height: 1.35;
+    }
+
+    /* =========================================
+       MODO EXPRESIONES / TRUCOS EN MÓVIL
+       ========================================= */
+    .expresion-superior-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .expresion-titulo {
+        font-size: var(--Title_M_movil);
+        text-align: left;
+    }
+
+    .expresion-definicion {
+        font-size: 18px;
+    }
+
+    .expresion-subtitulo {
+        font-size: 24px;
+    }
+
+    .expresion-cards-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+}

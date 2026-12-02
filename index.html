@@ -1,16 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SoulSkate</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
     <link rel="stylesheet" href="./assets/css/styles.css">
-    <script src="assets/js/mainMenu.js" defer></script> 
+    <script src="./assets/js/mainMenu.js" defer></script>
 </head>
+
 <body>
     <div class="container">
         <header class="site-header">   
+            <div class="header-top">
+                <button type="button" id="btn-menu-movil" class="btn-hamburguesa" aria-label="Abrir menú" aria-expanded="false">
+                    <i class="ph ph-list" aria-hidden="true"></i>
+                </button>
+                <a href="./index.html" class="logo">SoulSkate</a>
+            </div>
             <section class="h1">
                 <h1>SoulSkate</h1>
             </section>
@@ -22,11 +29,11 @@
                             <p>Fails</p>
                             <i class="ph ph-caret-down" aria-hidden="true"></i>
                         </button>
-                            <ul class="submenu">
-                                <li><a href="#accidentes">Accidentes</a></li>
-                                <li><a href="#trucos-arriesgados">Trucos Arriesgados</a></li>
-                                <li><a href="#errores-inicio">Errores de inicio</a></li>
-                            </ul>
+                        <ul class="submenu">
+                            <li><a href="./pages/subcategoria.html?sub=Accidentes">Accidentes</a></li>
+                            <li><a href="./pages/subcategoria.html?sub=Trucos arriesgados">Trucos Arriesgados</a></li>
+                            <li><a href="./pages/subcategoria.html?sub=Errores de inicio">Errores de inicio</a></li>
+                        </ul>
                     </li>
 
                     <!-- Movidas -->
@@ -36,45 +43,48 @@
                             <i class="ph ph-caret-down" aria-hidden="true"></i>
                         </button>
                         <ul class="submenu">
-                            <li><a href="#reuniones">Reuniones Pasadas</a></li>
+                            <li><a href="./pages/subcategoria.html?sub=Reuniones Pasadas">Reuniones Pasadas</a></li>
                             <li class="submenu-item">
-                            <button class="submenu-toggle" type="button" aria-expanded="false">
-                                <span>SkateParks</span>
-                                <i class="ph ph-caret-down" aria-hidden="true"></i>
-                            </button>
-                            <ul class="submenu-nested">
-                                <li><a href="#pura-pura">Pura Pura</a></li>
-                                <li><a href="#6-de-agosto">6 de Agosto</a></li>
-                                <li><a href="#avenida-del-poeta">Avenida del Poeta</a></li>
-                            </ul>
+                                <button class="submenu-toggle" type="button" aria-expanded="false">
+                                    <span>SkateParks</span>
+                                    <i class="ph ph-caret-down" aria-hidden="true"></i>
+                                </button>
+                                <ul class="submenu-nested">
+                                    <li><a href="./pages/subcategoria.html?sub=Pura Pura">Pura Pura</a></li>
+                                    <li><a href="./pages/subcategoria.html?sub=6 de Agosto">6 de Agosto</a></li>
+                                    <li><a href="./pages/subcategoria.html?sub=Avenida del Poeta">Avenida del Poeta</a></li>
+                                </ul>
                             </li>
                         </ul>
                     </li>
 
                     <!-- Música -->
                     <li class="menu-item">
-                    <button class="menu-toggle" type="button" aria-expanded="false">
-                        <p>Música</p>
-                        <i class="ph ph-caret-down" aria-hidden="true"></i>
-                    </button>
-                    <ul class="submenu">
-                        <li><a href="#playlists">Playlists de Spotify</a></li>
-                        <li><a href="#tocadas">Tocadas Musicales</a></li>
-                    </ul>
+                        <button class="menu-toggle" type="button" aria-expanded="false">
+                            <p>Música</p>
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="./pages/subcategoria.html?sub=Playlists de Spotify">Playlists de Spotify</a></li>
+                            <li><a href="./pages/subcategoria.html?sub=Tocadas Musicales">Tocadas Musicales</a></li>
+                        </ul>
                     </li>
+
+                    <!-- Glosario -->
                     <li class="menu-item">
-                    <button class="menu-toggle" type="button" aria-expanded="false">
-                        <p>Glosario</p>
-                        <i class="ph ph-caret-down" aria-hidden="true"></i>
-                    </button>
-                    <ul class="submenu">
-                        <li><a href="#expresiones">Expresiones</a></li>
-                        <li><a href="#trucos-skate">Trucos de Skate</a></li>
-                    </ul>
+                        <button class="menu-toggle" type="button" aria-expanded="false">
+                            <p>Glosario</p>
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="./pages/subcategoria.html?sub=Expresiones">Expresiones</a></li>
+                            <li><a href="./pages/subcategoria.html?sub=Trucos de Skate">Trucos de Skate</a></li>
+                        </ul>
                     </li>
                 </ul>
             </nav>
         </header>
+
         <main>
             <section class="description">
                 <header> 
@@ -96,21 +106,29 @@
             </section>
         </main>
     </div>
-    <footer class="site-footer">
 
-        <div class="footer-content">
-
-            <section class="footer-info">
-                <p>
-                    Apoyando la escena local de La Paz, únete a la crew
-                </p>
-                <p>
-                    Asfalto, madera y uretano desde 2026
-                </p>
-            </section>
-
+    <footer>
+        <svg viewBox="0 0 60 60" aria-hidden="true">
+            <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle">S</text>
+        </svg>
+        <div>
+            <p>Apoyando la escena local de La Paz, únete a la crew</p>
+            <p>Asfalto, madera y uretano desde 2026</p>
         </div>
-
     </footer>
+    <button type="button" id="btn-abrir-discord" class="btn-flotante-chat" aria-label="Cuéntanos tu historia">
+        <i class="ph ph-chat-centered-text" aria-hidden="true"></i>
+    </button>
+    <dialog id="modal-discord" class="modal-discord">
+        <div class="modal-discord-contenido">
+            <h2 class="modal-discord-titulo">Cuéntanos tu historia</h2>
+            <p class="modal-discord-texto">
+                Únete al grupo de Discord para conocer a más gente y que la próxima historia que aparezca sea la tuya.
+            </p>
+            <a href="https://discord.com/" target="_blank" rel="noopener noreferrer" class="btn-unirse-discord">
+                Unirse aquí
+            </a>
+        </div>
+    </dialog>
 </body>
 </html>

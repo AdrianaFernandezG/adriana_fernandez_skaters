@@ -1,0 +1,183 @@
+.site-header .h1 h1,
+.site-header .h1 h1 a,
+.site-header .h1 h1 a:visited,
+.site-header .h1 h1 a:hover,
+.site-header .h1 h1 a:active {
+    color: var(--stroke);
+    text-decoration: none;
+}
+
+.subcategoria-container {
+    background-color: var(--mainBackground);
+    min-height: 100vh;
+    padding: var(--s40) 6%;
+    font-family: var(--font_secundaria);
+    color: var(--accent);
+}
+
+.subcategoria-header {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto var(--s40);
+}
+
+.subcategoria-header h1 {
+    color: var(--stroke);
+    font-family: var(--font_secundaria);
+    font-size: var(--Title_M_pc);
+    font-weight: bolder;
+    margin: 0 0 var(--s16);
+}
+
+.subcategoria-desc {
+    color: var(--primary);
+    font-size: var(--p_seccion_pc);
+    font-weight: lighter;
+    line-height: 1.5;
+    padding: 0 0 80px 0;
+}
+
+.subtitulo-recientes {
+    color: var(--accent);
+    font-size: var(--nav_menu-pc);
+    font-weight: bolder;
+    margin: 0 0 var(--s16);
+    text-align: left;
+}
+
+.lista-experiencias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--s40);
+}
+
+/* Configuración de las cards */
+.skate-card {
+    background-color: var(--accent);
+    padding: var(--s16);
+    width: 100%; 
+    height: auto;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.skate-card:hover {
+    color: var(--accent);
+    background-color: var(--bg_header);
+    transform: translateY(-0.50rem);
+}
+
+.skate-card:hover .card-experiencia h3,
+.skate-card:hover .card-author,
+.skate-card:hover .card-title {
+    color: var(--accent);
+}
+
+.card-experiencia h3 {
+    color: var(--bg_header);
+    font-family: var(--font_secundaria);
+    font-size: var(--nav_menu-pc);
+    font-weight: normal;
+    line-height: 1;
+    margin: 0;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    height: 100%;
+}
+
+.card-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-author {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--bg_header);
+    font-family: var(--font_secundaria);
+    font-size: var(--p_seccion_pc);
+    font-weight: lighter;
+    margin-top: 2px;
+}
+
+.card-title {
+    color: var(--bg_header);
+    font-family: var(--font_secundaria);
+    font-size: var(--p_seccion_pc);
+    font-weight: lighter;
+    line-height: 1.25;
+    margin: 4px 0 0;
+}
+
+/* =========================================
+   ADAPTACIÓN MÓVIL SUBCATEGORÍA (MAX-WIDTH: 768PX)
+   ========================================= */
+@media (max-width: 768px) {
+    .subcategoria-container {
+        padding: 24px 20px 36px;
+    }
+
+    .subcategoria-header {
+        margin: 0 auto 20px;
+    }
+
+    .subcategoria-header h1 {
+        font-size: var(--Title_M_movil);
+        text-align: center;
+        line-height: 1.1;
+        margin-bottom: 14px;
+    }
+
+    .subcategoria-desc {
+        font-size: 18px;
+        text-align: left;
+        line-height: 1.35;
+        padding: 0;
+    }
+
+    .subtitulo-recientes {
+        font-size: 26px;
+        margin: 12px 0 16px;
+    }
+
+    .lista-experiencias {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .skate-card {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .card-experiencia h3 {
+        font-size: 24px;
+    }
+
+    .card-author,
+    .card-title {
+        font-size: 18px;
+    }
+}

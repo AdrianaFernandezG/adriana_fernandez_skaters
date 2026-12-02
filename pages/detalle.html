@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoulSkate - Detalle de Experiencia</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/subcategoria.css">
+    <link rel="stylesheet" href="../assets/css/detalle.css">
+    <script src="../assets/js/mainMenu.js" defer></script>
+    <script src="../assets/js/detalle.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header class="site-header">   
+            <div class="header-top">
+                <button type="button" id="btn-menu-movil" class="btn-hamburguesa" aria-label="Abrir menú" aria-expanded="false">
+                    <i class="ph ph-list" aria-hidden="true"></i>
+                </button>
+                <a href="../index.html" class="logo">SoulSkate</a>
+            </div>
+            <section class="h1">
+                <h1><a href="../index.html">SoulSkate</a></h1>
+            </section>
+            <nav class="main-navegation">
+                <ul class="main-menu">
+                    <!-- Fails -->
+                    <li class="menu-item">
+                        <button class="menu-toggle" type="button" aria-expanded="false">
+                            <p>Fails</p>
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="./subcategoria.html?sub=Accidentes">Accidentes</a></li>
+                            <li><a href="./subcategoria.html?sub=Trucos arriesgados">Trucos Arriesgados</a></li>
+                            <li><a href="./subcategoria.html?sub=Errores de inicio">Errores de inicio</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Movidas -->
+                    <li class="menu-item">
+                        <button class="menu-toggle" type="button" aria-expanded="false">
+                            <p>Movidas</p>
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="./subcategoria.html?sub=Reuniones Pasadas">Reuniones Pasadas</a></li>
+                            <li class="submenu-item">
+                                <button class="submenu-toggle" type="button" aria-expanded="false">
+                                    <span>SkateParks</span>
+                                    <i class="ph ph-caret-down" aria-hidden="true"></i>
+                                </button>
+                                <ul class="submenu-nested">
+                                    <li><a href="./subcategoria.html?sub=Pura Pura">Pura Pura</a></li>
+                                    <li><a href="./subcategoria.html?sub=6 de Agosto">6 de Agosto</a></li>
+                                    <li><a href="./subcategoria.html?sub=Avenida del Poeta">Avenida del Poeta</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Música -->
+                    <li class="menu-item">
+                        <button class="menu-toggle" type="button" aria-expanded="false">
+                            <p>Música</p>
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="./subcategoria.html?sub=Playlists de Spotify">Playlists de Spotify</a></li>
+                            <li><a href="./subcategoria.html?sub=Tocadas Musicales">Tocadas Musicales</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Glosario -->
+                    <li class="menu-item">
+                        <button class="menu-toggle" type="button" aria-expanded="false">
+                            <p>Glosario</p>
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="./subcategoria.html?sub=Expresiones">Expresiones</a></li>
+                            <li><a href="./subcategoria.html?sub=Trucos de Skate">Trucos de Skate</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Imagen Hero principal a todo el ancho (imagen1) -->
+        <figure class="detalle-hero">
+            <img id="detalle-imagen1" src="" alt="Imagen principal de la experiencia">
+        </figure>
+
+        <!-- Cuerpo de lectura con contenedores figure y distribución alternada -->
+        <main class="detalle-main" id="detalle-contenido">
+            <!-- Fila 1: Título a la izquierda + Reproductor de audio a la derecha -->
+            <section class="detalle-top-grid">
+                <div class="detalle-titulo-col">
+                    <h1 id="detalle-titulo">Cargando experiencia...</h1>
+                    <p id="detalle-autor" class="detalle-autor"></p>
+                </div>
+
+                <div class="detalle-audio-col" id="bloque-audio">
+                    <p class="audio-label">Escúchalo desde aquí:</p>
+                    <div class="custom-audio-player">
+                        <button type="button" id="btn-play-audio" class="audio-play-btn" aria-label="Reproducir o pausar">
+                            <i class="ph ph-play-circle" id="icono-play"></i>
+                        </button>
+                        <input type="range" id="barra-progreso" class="audio-slider" value="0" min="0" max="100">
+                        <audio id="audio-experiencia" preload="metadata"></audio>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fila 2: Figure izquierda + Párrafo 1 derecha -->
+            <section class="detalle-fila-mixta">
+                <figure class="fila-imagen-chica">
+                    <img id="detalle-imagen2" src="" alt="Fotografía de la escena">
+                </figure>
+                <div class="fila-texto">
+                    <p id="detalle-parrafo1"></p>
+                </div>
+            </section>
+
+            <!-- Fila 3: Figure panorámico intermedio -->
+            <figure class="detalle-imagen-ancha">
+                <img id="detalle-imagen3" src="" alt="Vista panorámica intermedia">
+            </figure>
+
+            <!-- Fila 4: Párrafo 2 izquierda + Figure derecha -->
+            <section class="detalle-fila-mixta fila-invertida">
+                <div class="fila-texto">
+                    <p id="detalle-parrafo2"></p>
+                </div>
+                <figure class="fila-imagen-chica">
+                    <img id="detalle-imagen4" src="" alt="Fotografía de cierre">
+                </figure>
+            </section>
+            <figure class="detalle-imagen-ancha" id="bloque-imagen5">
+                <img id="detalle-imagen5" src="" alt="Imagen final de la historia">
+            </figure>
+        </main>
+    </div>
+
+    <footer>
+        <svg viewBox="0 0 60 60" aria-hidden="true">
+            <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle">S</text>
+        </svg>
+        <div>
+            <p>Apoyando la escena local de La Paz, únete a la crew</p>
+            <p>Asfalto, madera y uretano desde 2026</p>
+        </div>
+    </footer>
+</body>
+</html>

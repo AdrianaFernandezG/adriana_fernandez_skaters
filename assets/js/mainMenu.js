@@ -1,59 +1,86 @@
 document.addEventListener('DOMContentLoaded', () => {
     const toggleButtons = document.querySelectorAll('.menu-toggle');
     const subToggleButtons = document.querySelectorAll('.submenu-toggle');
+    const btnMenu = document.getElementById("btn-menu-movil");
+    const navPrincipal = document.querySelector(".main-navegation");
+    const btnAbrir = document.getElementById("btn-abrir-discord");
+    const modal = document.getElementById("modal-discord");
+
+    // Menú hamburguesa móvil
+    if (btnMenu && navPrincipal) {
+        btnMenu.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const estaAbierto = navPrincipal.classList.toggle("abierto");
+            btnMenu.setAttribute("aria-expanded", String(estaAbierto));
+        });
+    }
+
+    // Modal de Discord
+    if (btnAbrir && modal) {
+        btnAbrir.addEventListener("click", () => modal.showModal());
+
+        modal.addEventListener("click", e => {
+            if (e.target === modal) modal.close();
+        });
+    }
 
     // Menús principales (Fails, Movidas, Música, Glosario)
     toggleButtons.forEach(button => {
         button.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const currentItem = button.closest('.menu-item');
-        const isOpen = currentItem.classList.contains('active');
+            e.stopPropagation();
+            const currentItem = button.closest('.menu-item');
+            const isOpen = currentItem.classList.contains('active');
 
-        // Cierra otros menús principales y submenús anidados
-        document.querySelectorAll('.menu-item.active').forEach(item => {
-            item.classList.remove('active');
-            item.querySelector('.menu-toggle').setAttribute('aria-expanded', 'false');
-        });
-        document.querySelectorAll('.submenu-item.active').forEach(sub => {
-            sub.classList.remove('active');
-            sub.querySelector('.submenu-toggle').setAttribute('aria-expanded', 'false');
-        });
+            document.querySelectorAll('.menu-item.active').forEach(item => {
+                item.classList.remove('active');
+                item.querySelector('.menu-toggle').setAttribute('aria-expanded', 'false');
+            });
+            document.querySelectorAll('.submenu-item.active').forEach(sub => {
+                sub.classList.remove('active');
+                sub.querySelector('.submenu-toggle').setAttribute('aria-expanded', 'false');
+            });
 
-        if (!isOpen) {
-            currentItem.classList.add('active');
-            button.setAttribute('aria-expanded', 'true');
-        }
+            if (!isOpen) {
+                currentItem.classList.add('active');
+                button.setAttribute('aria-expanded', 'true');
+            }
         });
     });
 
-    // Submenús anidados (SkateParks)
+    // Submenús (SkateParks)
     subToggleButtons.forEach(subButton => {
         subButton.addEventListener('click', (e) => {
-        e.stopPropagation(); // Evita que el clic cierre el menú padre "Movidas"
-        const currentSubItem = subButton.closest('.submenu-item');
-        const isSubOpen = currentSubItem.classList.contains('active');
+            e.stopPropagation();
+            const currentSubItem = subButton.closest('.submenu-item');
+            const isSubOpen = currentSubItem.classList.contains('active');
 
-        currentSubItem.classList.toggle('active', !isSubOpen);
-        subButton.setAttribute('aria-expanded', String(!isSubOpen));
+            currentSubItem.classList.toggle('active', !isSubOpen);
+            subButton.setAttribute('aria-expanded', String(!isSubOpen));
         });
     });
 
-    // Cierra todo al hacer clic fuera de la navegación
-    document.addEventListener('click', () => {
-        document.querySelectorAll('.menu-item.active').forEach(item => {
-        item.classList.remove('active');
-        item.querySelector('.menu-toggle').setAttribute('aria-expanded', 'false');
-        });
-        document.querySelectorAll('.submenu-item.active').forEach(sub => {
-        sub.classList.remove('active');
-        sub.querySelector('.submenu-toggle').setAttribute('aria-expanded', 'false');
-        });
+    // Cierra submenús al hacer clic fuera
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.site-header')) {
+            document.querySelectorAll('.menu-item.active').forEach(item => {
+                item.classList.remove('active');
+                item.querySelector('.menu-toggle').setAttribute('aria-expanded', 'false');
+            });
+            document.querySelectorAll('.submenu-item.active').forEach(sub => {
+                sub.classList.remove('active');
+                sub.querySelector('.submenu-toggle').setAttribute('aria-expanded', 'false');
+            });
+        }
     });
 });
 
 const listaExperiencias = document.querySelector(".lista-experiencias");
 
 async function cargarExperiencias() {
+    if (!listaExperiencias || window.location.pathname.includes("/pages/")) {
+        return;
+    }
+    
     const respuesta = await fetch("./data/experiencias.json");
     if (!respuesta.ok) {
         throw new Error(`No se pueden cargar las experiencias. Código ${respuesta.status}`);
@@ -99,5 +126,7 @@ async function cargarExperiencias() {
 }
 
 cargarExperiencias().catch(error => {
-    listaExperiencias.textContent = error.message;
+    if (listaExperiencias) {
+        listaExperiencias.textContent = error.message;
+    }
 });
