@@ -25,7 +25,6 @@
                     TyPOGRAPHI
     ==========================================================*/
     --font_principal: "Black Ops One", system-ui;
-    /*los valores duplicados se pueden simplificar*/
     --font_secundaria: "Oswald", system-ui;
     /*========================================================
                     Fonts size
@@ -33,6 +32,7 @@
     /*==============================
             Desktop
     =================================*/
+    --logo-pc: 95px;
     --p_seccion_pc: 31px;
     --Title_M_pc: 61px;
     --nav_menu-pc: 39px;
@@ -69,7 +69,7 @@
 
 .site-header h1 {
     font-family: var(--font_principal);
-    font-size: 95px;
+    font-size: var(--logo-pc);
     font-weight: normal;
 }
 
@@ -415,12 +415,15 @@ footer svg text {
 
 .btn-flotante-chat i {
     font-size: 80px;
-    color:var(--bg_header);
-    
+    color: inherit;
+    transition: color 0.2s ease;
 }
 
 .btn-flotante-chat:hover {
     transform: translateY(-3px);
+    background-color: var(--bg_header);
+    color:var(--stroke);
+    border: 4px solid var(--stroke);
 
 }
 
@@ -533,6 +536,7 @@ footer svg text {
         --p_seccion-movil: 20px;
         --Title_M_movil: 31px;
         --nav_menu-movil: 25px;
+        --logo-movil: 39px;
     }
 
     /* Quitar el padding gigante de escritorio */
@@ -540,7 +544,6 @@ footer svg text {
         padding: 0 20px 32px;
     }
 
-    /* Cabecera móvil */
     .site-header .h1 {
         display: none;
     }
@@ -560,14 +563,14 @@ footer svg text {
         background: none;
         border: none;
         color: var(--stroke);
-        font-size: 39px;
+        font-size: var(--logo-movil);
         padding: 0;
         cursor: pointer;
     }
 
     .header-top .logo {
         font-family: var(--font_principal);
-        font-size: 39px;
+        font-size: var(--logo-movil);
         color: var(--stroke);
         text-decoration: none;
         line-height: 1;
@@ -621,7 +624,7 @@ footer svg text {
         font-size: 18px;
     }
 
-    /* Título y descripción apilados verticalmente */
+    /* Título y descripción */
     .description {
         flex-direction: column;
         align-items: stretch;
@@ -647,7 +650,7 @@ footer svg text {
         line-height: 1.35;
     }
 
-    /* Subtítulo "Lo más destacado:" */
+    /* Subtítulo */
     .content-section {
         padding: 0;
     }
