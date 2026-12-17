@@ -149,14 +149,14 @@
     }
 
     .subcategoria-desc {
-        font-size: 18px;
+        font-size: var(--p_seccion-movil);
         text-align: left;
         line-height: 1.35;
         padding: 0;
     }
 
     .subtitulo-recientes {
-        font-size: 26px;
+        font-size: var(--Title_M_movil);
         margin: 12px 0 16px;
     }
 
@@ -173,11 +173,11 @@
     }
 
     .card-experiencia h3 {
-        font-size: 24px;
+        font-size: var(--Title_M_movil);
     }
 
     .card-author,
     .card-title {
-        font-size: 18px;
+        font-size: var(--p_seccion-movil);
     }
 }

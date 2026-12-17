@@ -21,7 +21,7 @@
 .fila-imagen-chica,
 .playlist-cover,
 .expresion-imagen {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 9;
 }
 
 .truco-video-box {
@@ -45,18 +45,18 @@
 }
 
 .detalle-hero {
-    height: 660px;
+    height: 560px;
 }
 
 .detalle-imagen-ancha {
-    height: 360px;
+    height: 260px;
 }
 
 /* =========================================
    CONTENEDOR PRINCIPAL Y TIPOGRAFÍAS
    ========================================= */
 .detalle-main {
-    background-color: #555555;
+    background-color:var(--mainBackground);
     padding: var(--s40) 8%;
     font-family: var(--font_secundaria);
     color: var(--primary);
@@ -122,7 +122,7 @@
 
 .detalle-autor {
     color: var(--accent);
-    font-size: 0.95rem;
+    font-size: var(--nav_menu-pc);
     margin: 0;
 }
 
@@ -275,7 +275,8 @@
 .expresion-superior-grid {
     display: grid;
     grid-template-columns: 1.2fr 1fr;
-    gap: var(--s40);
+    gap: var(--s24);
+    padding: 80px 0 0 0;
     align-items: start;
 }
 
@@ -291,14 +292,15 @@
 
 .expresion-relacionadas {
     display: flex;
+    padding: 112px 0 0 0;
     flex-direction: column;
-    gap: var(--s16);
+    gap: var(--s32);
 }
 
 .expresion-cards-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: var(--s24);
+    gap: var(--s32);
 }
 
 /* =========================================
@@ -313,8 +315,8 @@
     .detalle-main.modo-playlist,
     .detalle-main.modo-expresion {
         justify-content: flex-start;
-        padding: 24px 20px 36px;
-        gap: 24px;
+        padding: var(--s24) 20px 36px;
+        gap: var(--s24);
     }
 
     /* Apilado vertical para todas las cuadrículas */
@@ -326,13 +328,13 @@
     .expresion-cards-grid {
         display: flex;
         flex-direction: column;
-        gap: 18px;
+        gap: var(--s24);
     }
 
     /* Títulos principales en móvil */
     .detalle-titulo-col h1,
     .playlist-titulo {
-        font-size: 31px;
+        font-size: var(--logo-movil);
         text-align: center;
         line-height: 1.1;
         padding: 0;
@@ -345,15 +347,16 @@
     }
 
     .detalle-autor {
-        text-align: center;
-        font-size: 16px;
+        text-align: left;
+        font-size: var(--nav_menu-movil);
+        padding: 0 0 96px 0;
     }
 
     /* Subtítulos en móvil */
     .audio-label,
     .playlist-subtitulo,
     .expresion-subtitulo {
-        font-size: 22px;
+        font-size: var(--nav_menu-movil);
         padding: 0;
     }
 
@@ -362,7 +365,7 @@
     .playlist-descripcion,
     .playlist-tracklist,
     .expresion-definicion {
-        font-size: 18px;
+        font-size: var(--p_seccion-movil);
         line-height: 1.4;
         text-align: left;
         max-width: 100%;
@@ -387,7 +390,7 @@
     }
 
     .btn-spotify-playlist {
-        font-size: 26px;
+        font-size: var(--Title_M_movil);
         padding: 14px 24px;
         border-radius: 12px;
         width: 92%;

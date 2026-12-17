@@ -13,12 +13,12 @@
     /*========================================================
                     Variables de color
     ==========================================================*/
-    --bg_header: #1A1C1B;
-    --navColor: #2D2E30;
+    --bg_header: #171616;
+    --navColor: #2e3032;
     --primary:  #FDFDFD;
-    --stroke: #7BFF3E;
-    --accent:#AFFC88;
-    --mainBackground: #5E605F;
+    --stroke: #7cf046;
+    --accent:#addf94;
+    --mainBackground: #545857;
     --white: #fff;
 
     /*========================================================
@@ -32,11 +32,11 @@
     /*==============================
             Desktop
     =================================*/
-    --logo-pc: 95px;
-    --p_seccion_pc: 31px;
-    --Title_M_pc: 61px;
-    --nav_menu-pc: 39px;
-    --subtitle-button: 49px;
+    --logo-pc: 76px;
+    --p_seccion_pc: 25px;
+    --Title_M_pc: 49px;
+    --nav_menu-pc: 31px;
+    --subtitle-button: 39px;
     
 
     /*========================================================
@@ -241,7 +241,7 @@ main{
 .description {
     background-color: var(--mainBackground); 
     width: 100%;
-    padding: 232px 0;
+    padding: 192px 0;
     box-sizing: border-box;
     display: flex;
     align-items: center;
@@ -251,7 +251,7 @@ main{
 
 .description header {
     flex: 1;
-    max-width: 700px;
+    max-width: 550px;
 }
 
 .description header h2 {
@@ -533,10 +533,10 @@ footer svg text {
 
 @media (max-width: 768px) {
     :root {
-        --p_seccion-movil: 20px;
-        --Title_M_movil: 31px;
-        --nav_menu-movil: 25px;
-        --logo-movil: 39px;
+        --p_seccion-movil: 16px;
+        --Title_M_movil: 25px;
+        --nav_menu-movil: 20px;
+        --logo-movil: 31px;
     }
 
     /* Quitar el padding gigante de escritorio */
